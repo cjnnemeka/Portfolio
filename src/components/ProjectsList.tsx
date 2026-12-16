@@ -4,189 +4,165 @@ import { useState } from 'react'
 import { motion } from 'framer-motion'
 import Link from 'next/link'
 import { projects } from '@/data/projects'
-import { asset } from '@/lib/utils'
 
+/**
+ * Work index as a ledger rather than a card gallery.
+ * Dense rows, left aligned, evidence in the row itself: scale and status
+ * sit next to the name so the list argues for itself before anyone clicks.
+ */
 export default function ProjectsList() {
   return (
     <section id="work" className="responsive-padding" style={{
-      padding: '120px 48px 80px 48px',
+      padding: '92px 48px 80px 48px',
+      maxWidth: '1280px',
+      margin: '0 auto',
     }}>
-      {/* Section header */}
       <motion.div
-        initial={{ opacity: 0, y: 20 }}
+        initial={{ opacity: 0, y: 14 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: '-80px' }}
-        transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+        viewport={{ once: true, margin: '-60px' }}
+        transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
         style={{
           display: 'flex',
           justifyContent: 'space-between',
           alignItems: 'baseline',
-          marginBottom: '56px',
-          paddingBottom: '20px',
-          borderBottom: '1px solid var(--border)',
+          paddingBottom: '14px',
+          borderBottom: '1px solid var(--text-primary)',
         }}
       >
         <h2 style={{
-          fontFamily: 'var(--font-display)',
-          fontSize: 'clamp(1.5rem, 3vw, 2.25rem)',
-          fontWeight: 700,
+          fontFamily: 'var(--font-mono)',
+          fontSize: '0.625rem',
+          fontWeight: 500,
           color: 'var(--text-primary)',
-          letterSpacing: '-0.03em',
+          letterSpacing: '0.16em',
+          textTransform: 'uppercase',
+          margin: 0,
         }}>
-          Selected Work
+          Work
         </h2>
         <span style={{
           fontFamily: 'var(--font-mono)',
-          fontSize: '0.6875rem',
+          fontSize: '0.625rem',
           color: 'var(--text-muted)',
-          letterSpacing: '0.06em',
+          letterSpacing: '0.1em',
         }}>
-          {String(projects.length).padStart(2, '0')} Projects
+          {String(projects.length).padStart(2, '0')} / Shipped first
         </span>
       </motion.div>
 
-      {/* Project grid / 2 columns desktop, 1 column mobile */}
-      <div style={{
-        display: 'grid',
-        gridTemplateColumns: 'repeat(2, 1fr)',
-        gap: '48px 40px',
-      }}
-        className="projects-grid"
-      >
-        {projects.map((project, index) => (
-          <ProjectCard key={project.slug} project={project} index={index} />
+      <div>
+        {projects.map((project, i) => (
+          <Row key={project.slug} project={project} index={i} />
         ))}
       </div>
-
     </section>
   )
 }
 
-function ProjectCard({ project, index }: { project: typeof projects[number]; index: number }) {
+function Row({ project, index }: { project: typeof projects[number]; index: number }) {
   const [hovered, setHovered] = useState(false)
+  const concept = project.status === 'Concept'
 
   return (
     <Link href={`/work/${project.slug}`} style={{ textDecoration: 'none' }}>
       <motion.div
-        initial={{ opacity: 0, y: 40 }}
+        initial={{ opacity: 0, y: 16 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: '-80px' }}
-        transition={{
-          duration: 0.8,
-          ease: [0.16, 1, 0.3, 1],
-          delay: index * 0.08,
-        }}
+        viewport={{ once: true, margin: '-50px' }}
+        transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1], delay: index * 0.05 }}
         onMouseEnter={() => setHovered(true)}
         onMouseLeave={() => setHovered(false)}
+        className="work-row"
         style={{
+          display: 'grid',
+          gridTemplateColumns: '34px minmax(0, 1.5fr) minmax(0, 1.25fr) 68px 86px',
+          gap: '20px',
+          alignItems: 'baseline',
+          padding: '22px 0',
+          borderBottom: '1px solid var(--border)',
           cursor: 'pointer',
-          transform: hovered ? 'translateY(-4px)' : 'translateY(0)',
-          transition: 'transform 0.5s cubic-bezier(0.16, 1, 0.3, 1)',
+          backgroundColor: hovered ? 'var(--bg-card)' : 'transparent',
+          boxShadow: hovered ? '0 0 0 14px var(--bg-card)' : 'none',
+          transition: 'background-color .22s ease, box-shadow .22s ease',
         }}
       >
-        {/* Thumbnail */}
-        <div style={{
-          aspectRatio: '16 / 10',
-          backgroundColor: 'var(--bg-card)',
-          borderRadius: '16px',
-          overflow: 'hidden',
-          border: `1px solid ${hovered ? 'var(--border-hover)' : 'var(--border)'}`,
-          transition: 'border-color 0.4s ease',
-          marginBottom: '24px',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'center',
+        {/* index */}
+        <span style={{
+          fontFamily: 'var(--font-mono)',
+          fontSize: '0.625rem',
+          color: hovered ? project.color : 'var(--text-muted)',
+          letterSpacing: '0.08em',
+          transition: 'color .22s ease',
         }}>
-          {project.thumbnail ? (
-            <img
-              src={asset(project.thumbnail)}
-              alt={project.title}
-              style={{
-                width: '100%',
-                height: '100%',
-                objectFit: 'cover',
-                transform: hovered ? 'scale(1.03)' : 'scale(1)',
-                transition: 'transform 0.6s cubic-bezier(0.16, 1, 0.3, 1)',
-              }}
-              draggable={false}
-            />
-          ) : (
-            <span style={{
-              fontFamily: 'var(--font-mono)',
-              fontSize: '0.6875rem',
-              color: 'var(--text-muted)',
-              textTransform: 'uppercase',
-              letterSpacing: '0.1em',
-            }}>
-              [{project.title}]
-            </span>
-          )}
-        </div>
+          {String(index + 1).padStart(2, '0')}
+        </span>
 
-        {/* Info */}
-        <div>
-          {/* Index + year */}
-          <div style={{ display: 'flex', gap: '16px', marginBottom: '10px' }}>
-            <span style={{
-              fontFamily: 'var(--font-mono)',
-              fontSize: '0.625rem',
-              color: 'var(--text-muted)',
-              letterSpacing: '0.08em',
-            }}>
-              {String(index + 1).padStart(2, '0')}
-            </span>
-            <span style={{
-              fontFamily: 'var(--font-mono)',
-              fontSize: '0.625rem',
-              color: 'var(--text-muted)',
-              letterSpacing: '0.08em',
-            }}>
-              {project.year}
-            </span>
-          </div>
-
-          {/* Title */}
-          <h3 style={{
+        {/* name + subtitle */}
+        <div style={{ minWidth: 0 }}>
+          <p style={{
             fontFamily: 'var(--font-display)',
-            fontSize: 'clamp(1.5rem, 2.5vw, 2rem)',
+            fontSize: '1.3125rem',
             fontWeight: 700,
-            letterSpacing: '-0.03em',
-            lineHeight: 1.1,
+            letterSpacing: '-0.028em',
+            lineHeight: 1.15,
             color: hovered ? project.color : 'var(--text-primary)',
-            transition: 'color 0.4s ease',
-            marginBottom: '8px',
+            transition: 'color .22s ease',
+            margin: '0 0 5px',
           }}>
             {project.title}
-          </h3>
-
-          {/* Subtitle */}
+          </p>
           <p style={{
             fontFamily: 'var(--font-body)',
-            fontSize: '0.9375rem',
+            fontSize: '0.8125rem',
+            fontWeight: 300,
+            lineHeight: 1.45,
             color: 'var(--text-secondary)',
-            lineHeight: 1.5,
-            marginBottom: '16px',
+            margin: 0,
           }}>
             {project.subtitle}
           </p>
-
-          {/* Tags */}
-          <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap' }}>
-            {project.tags.map((tag) => (
-              <span key={tag} style={{
-                fontFamily: 'var(--font-mono)',
-                fontSize: '0.5625rem',
-                color: 'var(--text-muted)',
-                padding: '4px 10px',
-                border: '1px solid var(--border)',
-                borderRadius: '100px',
-                letterSpacing: '0.04em',
-              }}>
-                {tag}
-              </span>
-            ))}
-          </div>
         </div>
+
+        {/* scale */}
+        <p className="work-scale" style={{
+          fontFamily: 'var(--font-mono)',
+          fontSize: '0.625rem',
+          lineHeight: 1.6,
+          color: 'var(--text-muted)',
+          letterSpacing: '0.04em',
+          margin: 0,
+          minWidth: 0,
+        }}>
+          {project.scale}
+        </p>
+
+        {/* year */}
+        <span className="work-year" style={{
+          fontFamily: 'var(--font-mono)',
+          fontSize: '0.625rem',
+          color: 'var(--text-muted)',
+          letterSpacing: '0.06em',
+        }}>
+          {project.year}
+        </span>
+
+        {/* status */}
+        <span style={{
+          justifySelf: 'start',
+          fontFamily: 'var(--font-mono)',
+          fontSize: '0.5625rem',
+          letterSpacing: '0.1em',
+          textTransform: 'uppercase',
+          padding: '4px 9px',
+          borderRadius: '3px',
+          whiteSpace: 'nowrap',
+          color: concept ? 'var(--text-muted)' : project.color,
+          border: `1px solid ${concept ? 'var(--border)' : project.color + '55'}`,
+          backgroundColor: concept ? 'transparent' : project.color + '12',
+        }}>
+          {project.status}
+        </span>
       </motion.div>
     </Link>
   )

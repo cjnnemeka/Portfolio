@@ -175,3 +175,10 @@ a {
     display: none !important;
   }
 }
+
+/* Work ledger + hero proof strip: collapse on narrow screens */
+@media (max-width: 860px) {
+  .work-row { grid-template-columns: 26px minmax(0, 1fr) 80px !important; gap: 14px !important; }
+  .work-scale, .work-year { display: none; }
+  .hero-proof { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 20px !important; }
+}

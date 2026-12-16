@@ -1,6 +1,8 @@
 export const projects = [
   {
     slug: 'noelx',
+    scale: '10 modules · 25 API routes · 2 months',
+    status: 'Live',
     title: 'NoelX',
     subtitle: 'AI-Powered Patient Recovery System',
     description: 'A three-layer patient retention platform for medical spas. Designed, architected and built solo in two months, including the compliance posture. 10 modules, 25 API routes, SMS, billing. Live.',
@@ -12,6 +14,8 @@ export const projects = [
   },
   {
     slug: 'visitwise',
+    scale: '67,499 lines · 161 test files · 57 migrations',
+    status: 'In build',
     title: 'VisitWise',
     subtitle: 'Prior Authorization for Independent Clinics',
     description: 'A production healthcare SaaS tracking insurance authorizations for small clinics. 67,499 lines, 161 test files, 57 migrations, OCR, PDF generation and a HIPAA security posture designed before the first screen. Built solo with a revenue cycle specialist.',
@@ -22,6 +26,8 @@ export const projects = [
   },
   {
     slug: 'keel',
+    scale: '23,570 lines · monorepo · Docker',
+    status: 'Built',
     title: 'Keel',
     subtitle: 'Governance for AI-Authored Design Systems',
     description: 'A governance layer between a design system and the AI tools consuming it. Policy lives in code, every action is logged and reversible, and anything shipping passes a human first. Built solo on the Anthropic API.',
@@ -33,6 +39,8 @@ export const projects = [
   },
   {
     slug: 'clovr',
+    scale: '7 screens · competitive teardown',
+    status: 'Concept',
     title: 'Clovr',
     subtitle: 'Trade Promotion & Deduction Recovery Platform',
     description: 'A financial operations platform for CPG brands recovering invalid retailer deductions through better data visibility and faster dispute workflows. Self-initiated.',
@@ -44,6 +52,8 @@ export const projects = [
   },
   {
     slug: 'nexora',
+    scale: '6 screens · IA and component patterns',
+    status: 'Concept',
     title: 'Nexora',
     subtitle: 'CRM & Sales Management Platform',
     description: 'A unified sales pipeline and invoicing system for service businesses, built to reduce deal leakage. Self-initiated.',

@@ -2,176 +2,134 @@
 
 import { motion } from 'framer-motion'
 
-const revealLine = {
-  hidden: { y: '110%', rotate: 3 },
-  visible: (i: number) => ({
-    y: '0%',
-    rotate: 0,
-    transition: {
-      duration: 1.2,
-      ease: [0.16, 1, 0.3, 1] as const,
-      delay: 0.15 + i * 0.1,
-    },
-  }),
-}
-
-const fadeIn = {
-  hidden: { opacity: 0, y: 16 },
+const rise = {
+  hidden: { opacity: 0, y: 14 },
   visible: (i: number) => ({
     opacity: 1,
     y: 0,
-    transition: {
-      duration: 0.9,
-      ease: [0.16, 1, 0.3, 1] as const,
-      delay: 0.7 + i * 0.12,
-    },
+    transition: { duration: 0.7, ease: [0.16, 1, 0.3, 1] as const, delay: 0.08 + i * 0.07 },
   }),
 }
 
-export default function Hero() {
-  const headlineLines = [
-    'I build complete',
-    'products alone.',
-  ]
+const PROOF = [
+  { n: '67,499', l: 'lines in VisitWise, written solo' },
+  { n: '161', l: 'test files in it' },
+  { n: '2 mo', l: 'NoelX, blank repo to live' },
+  { n: '0', l: 'engineers hired' },
+]
 
+export default function Hero() {
   return (
     <section className="responsive-padding" style={{
-      minHeight: '100vh',
-      display: 'flex',
-      flexDirection: 'column',
-      alignItems: 'center',
-      justifyContent: 'center',
-      padding: '120px 48px 80px 48px',
-      textAlign: 'center',
-      position: 'relative',
+      padding: '88px 48px 0 48px',
+      maxWidth: '1280px',
+      margin: '0 auto',
     }}>
-      {/* Label */}
+      {/* eyebrow */}
       <motion.p
-        initial={{ opacity: 0, y: 12 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.1 }}
+        custom={0} initial="hidden" animate="visible" variants={rise}
         style={{
           fontFamily: 'var(--font-mono)',
-          fontSize: '0.5625rem',
+          fontSize: '0.625rem',
           color: 'var(--text-muted)',
-          letterSpacing: '0.18em',
+          letterSpacing: '0.16em',
           textTransform: 'uppercase',
-          marginBottom: '48px',
+          marginBottom: '28px',
         }}
       >
-        Cj Nnemeka · Product Designer &amp; Developer
+        Cj Nnemeka · Product designer and developer · Houston
       </motion.p>
 
-      {/* Headline */}
-      <div style={{ marginBottom: '48px' }}>
-        {headlineLines.map((line, i) => (
-          <div key={i} style={{ overflow: 'hidden', lineHeight: 1 }}>
-            <motion.div
-              custom={i}
-              initial="hidden"
-              animate="visible"
-              variants={revealLine}
-              style={{
-                fontFamily: 'var(--font-display)',
-                fontSize: 'clamp(3.25rem, 8.5vw, 8rem)',
-                fontWeight: 700,
-                letterSpacing: '-0.045em',
-                color: 'var(--text-primary)',
-                lineHeight: 1.05,
-                paddingBottom: '8px',
-              }}
-            >
-              {line}
-            </motion.div>
-          </div>
-        ))}
-      </div>
-
-      {/* Divider */}
-      <motion.div
-        initial={{ scaleX: 0 }}
-        animate={{ scaleX: 1 }}
-        transition={{ duration: 1, ease: [0.16, 1, 0.3, 1], delay: 0.5 }}
+      {/* headline */}
+      <motion.h1
+        custom={1} initial="hidden" animate="visible" variants={rise}
         style={{
-          height: '1px',
-          width: '100%',
-          maxWidth: '560px',
-          backgroundColor: 'var(--border-hover)',
-          marginBottom: '32px',
+          fontFamily: 'var(--font-display)',
+          fontSize: 'clamp(2.25rem, 5.4vw, 4.25rem)',
+          fontWeight: 700,
+          letterSpacing: '-0.042em',
+          lineHeight: 1.03,
+          color: 'var(--text-primary)',
+          maxWidth: '15ch',
+          margin: '0 0 24px',
         }}
-      />
+      >
+        I build complete products alone.
+      </motion.h1>
 
-      {/* Description */}
+      {/* lede */}
       <motion.p
-        custom={0}
-        initial="hidden"
-        animate="visible"
-        variants={fadeIn}
+        custom={2} initial="hidden" animate="visible" variants={rise}
         style={{
           fontFamily: 'var(--font-body)',
           fontSize: '1.0625rem',
           fontWeight: 300,
-          lineHeight: 1.65,
+          lineHeight: 1.6,
           color: 'var(--text-secondary)',
-          maxWidth: '480px',
-          marginBottom: '40px',
+          maxWidth: '54ch',
+          margin: '0 0 44px',
         }}
       >
-        I design, architect and build complex software end to end. No team to staff and no handoff, which is why it ships in weeks instead of quarters.
+        Design, architecture and production code, end to end. No team to staff and
+        no handoff, which is why it ships in weeks instead of quarters.
       </motion.p>
 
-      {/* Status pills */}
+      {/* proof strip */}
       <motion.div
-        custom={1}
-        initial="hidden"
-        animate="visible"
-        variants={fadeIn}
-        style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', justifyContent: 'center' }}
+        custom={3} initial="hidden" animate="visible" variants={rise}
+        className="hero-proof"
+        style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(4, minmax(0, 1fr))',
+          gap: '28px',
+          paddingTop: '26px',
+          borderTop: '1px solid var(--border)',
+        }}
       >
-        {['Booking Q1 2027', 'Houston, TX', 'Design to Production'].map((label) => (
-          <span key={label} style={{
-            fontFamily: 'var(--font-mono)',
-            fontSize: '0.5625rem',
-            color: 'var(--text-muted)',
-            padding: '5px 14px',
-            border: '1px solid var(--border)',
-            borderRadius: '100px',
-            letterSpacing: '0.08em',
-          }}>
-            {label}
-          </span>
+        {PROOF.map((p) => (
+          <div key={p.l} style={{ minWidth: 0 }}>
+            <p style={{
+              fontFamily: 'var(--font-display)',
+              fontSize: 'clamp(1.35rem, 2.3vw, 1.85rem)',
+              fontWeight: 700,
+              letterSpacing: '-0.03em',
+              lineHeight: 1,
+              color: 'var(--text-primary)',
+              margin: '0 0 7px',
+            }}>
+              {p.n}
+            </p>
+            <p style={{
+              fontFamily: 'var(--font-mono)',
+              fontSize: '0.5625rem',
+              lineHeight: 1.5,
+              color: 'var(--text-muted)',
+              letterSpacing: '0.07em',
+              textTransform: 'uppercase',
+              margin: 0,
+            }}>
+              {p.l}
+            </p>
+          </div>
         ))}
       </motion.div>
 
-      {/* Scroll indicator */}
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 1.8, duration: 0.8 }}
+      {/* availability */}
+      <motion.p
+        custom={4} initial="hidden" animate="visible" variants={rise}
         style={{
-          position: 'absolute',
-          bottom: '32px',
-          display: 'flex',
-          flexDirection: 'column',
-          alignItems: 'center',
-          gap: '8px',
+          fontFamily: 'var(--font-mono)',
+          fontSize: '0.625rem',
+          color: 'var(--text-muted)',
+          letterSpacing: '0.08em',
+          marginTop: '26px',
         }}
       >
-        <span style={{
-          fontFamily: 'var(--font-mono)',
-          fontSize: '0.5625rem',
-          color: 'var(--text-muted)',
-          textTransform: 'uppercase',
-          letterSpacing: '0.15em',
-        }}>
-          Scroll
-        </span>
-        <motion.div
-          animate={{ height: ['16px', '32px', '16px'] }}
-          transition={{ repeat: Infinity, duration: 2.4, ease: 'easeInOut' }}
-          style={{ width: '1px', backgroundColor: 'var(--text-muted)' }}
-        />
-      </motion.div>
+        Booking builds for Q1 2027 ·{' '}
+        <a href="mailto:cjnnemeka@gmail.com" style={{ color: 'var(--text-primary)' }}>
+          cjnnemeka@gmail.com
+        </a>
+      </motion.p>
     </section>
   )
 }
