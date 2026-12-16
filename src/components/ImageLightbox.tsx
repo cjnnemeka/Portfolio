@@ -20,7 +20,7 @@ export default function ImageLightbox({ src, alt, style, className }: ImageLight
     setOpen(true)
     requestAnimationFrame(() => setVisible(true))
     document.body.style.overflow = 'hidden'
-    // Pause Lenis smooth scroll — otherwise wheel events oscillate against the locked body and blink the page.
+    // Pause Lenis smooth scroll / otherwise wheel events oscillate against the locked body and blink the page.
     window.__lenis?.stop()
   }
 

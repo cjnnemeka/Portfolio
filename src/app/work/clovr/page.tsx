@@ -277,7 +277,7 @@ function AnimatedMetric({ value }: { value: string }) {
   return <span ref={ref}>{display}</span>
 }
 
-/* ── Decision card — two-column split layout ── */
+/* ── Decision card / two-column split layout ── */
 
 function DecisionCard({
   number,
@@ -345,7 +345,7 @@ function DecisionCard({
         gridTemplateColumns: '1fr 1fr',
         gap: '0px',
       }}>
-        {/* Left column — Challenge */}
+        {/* Left column / Challenge */}
         <div style={{ paddingRight: '40px' }}>
           <span style={{
             fontFamily: 'var(--font-mono)',
@@ -370,7 +370,7 @@ function DecisionCard({
           </p>
         </div>
 
-        {/* Right column — Decision + Result */}
+        {/* Right column / Decision + Result */}
         <div style={{
           borderLeft: `2px solid ${accentColor}`,
           paddingLeft: '40px',
@@ -566,7 +566,7 @@ export default function ClovrCaseStudy() {
                 lineHeight: 1.5,
               }}
             >
-              Designing a trade promotion management platform that turns financial chaos into recoverable revenue — helping CPG brands stop losing millions to invalid retailer deductions.
+              Designing a trade promotion management platform that turns financial chaos into recoverable revenue, helping CPG brands stop losing millions to invalid retailer deductions.
             </motion.p>
           </div>
 
@@ -588,7 +588,7 @@ export default function ClovrCaseStudy() {
               { label: 'Role', value: 'Product Designer' },
               { label: 'Timeline', value: '2024' },
               { label: 'Tools', value: 'Figma, FigJam, Maze, Miro' },
-              { label: 'Type', value: 'B2B SaaS — Concept' },
+              { label: 'Type', value: 'B2B SaaS: Concept' },
             ].map((item) => (
               <div key={item.label}>
                 <p style={{
@@ -633,15 +633,15 @@ export default function ClovrCaseStudy() {
           className="responsive-padding"
           style={{ padding: '0 48px 120px 48px' }}
         >
-          <ParallaxImage label="Clovr — Dashboard Overview" aspect="16 / 8" src="/images/Clovr/Free_MacBook_Pro_1.png" />
+          <ParallaxImage label="Clovr: Dashboard Overview" aspect="16 / 8" src="/images/Clovr/Free_MacBook_Pro_1.png" />
         </motion.section>
 
-        {/* ━━━ 01 — THE PROBLEM ━━━ */}
+        {/* ━━━ 01 / THE PROBLEM ━━━ */}
         <section className="responsive-padding" style={{ padding: '0 48px' }}>
           <StaggerContainer>
             <div style={{ maxWidth: '720px' }}>
               <motion.div variants={staggerChild}>
-                <SectionLabel text="01 — The Problem" />
+                <SectionLabel text="01 / The Problem" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <SectionTitle text="The Problem" />
@@ -649,12 +649,12 @@ export default function ClovrCaseStudy() {
               <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
                 <motion.div variants={staggerChild}>
                   <BodyText>
-                    Consumer packaged goods brands spend 15–25% of gross revenue on trade promotions — slotting fees, discounts, marketing allowances, and retailer incentives. When those promotions run, retailers deduct the agreed amounts directly from invoices. The problem: 5–10% of those deductions are invalid. Wrong amounts, duplicate charges, promotions that never ran, expired deals still being claimed. For a mid-size CPG brand doing $50M in revenue, that's $375K–$750K in lost profit sitting in unresolved deductions every year.
+                    Consumer packaged goods brands spend 15–25% of gross revenue on trade promotions, slotting fees, discounts, marketing allowances, and retailer incentives. When those promotions run, retailers deduct the agreed amounts directly from invoices. The problem: 5–10% of those deductions are invalid. Wrong amounts, duplicate charges, promotions that never ran, expired deals still being claimed. For a mid-size CPG brand doing $50M in revenue, that's $375K–$750K in lost profit sitting in unresolved deductions every year.
                   </BodyText>
                 </motion.div>
                 <motion.div variants={staggerChild}>
                   <BodyText>
-                    The existing workflow is brutal. Finance teams manually cross-reference deduction line items against promotion agreements, check libraries, and retailer portals — across spreadsheets, email threads, and disconnected systems. A single deduction can take 45 minutes to validate. By the time the team processes the backlog, the dispute window has closed and the money is gone.
+                    The existing workflow is brutal. Finance teams manually cross-reference deduction line items against promotion agreements, check libraries, and retailer portals, across spreadsheets, email threads, and disconnected systems. A single deduction can take 45 minutes to validate. By the time the team processes the backlog, the dispute window has closed and the money is gone.
                   </BodyText>
                 </motion.div>
               </div>
@@ -674,7 +674,7 @@ export default function ClovrCaseStudy() {
                 lineHeight: 1.3,
                 color: 'var(--text-primary)',
               }}>
-                &ldquo;Invalid deductions cost CPG companies 5–10% of trade claims in lost profit — and most brands don&rsquo;t have the infrastructure to fight back.&rdquo;
+                &ldquo;Invalid deductions cost CPG companies 5–10% of trade claims in lost profit, and most brands don&rsquo;t have the infrastructure to fight back.&rdquo;
               </p>
             </motion.div>
           </StaggerContainer>
@@ -682,12 +682,12 @@ export default function ClovrCaseStudy() {
 
         <Divider />
 
-        {/* ━━━ 02 — RESEARCH & DISCOVERY ━━━ */}
+        {/* ━━━ 02 / RESEARCH & DISCOVERY ━━━ */}
         <section className="responsive-padding" style={{ padding: '0 48px' }}>
           <StaggerContainer>
             <div style={{ maxWidth: '720px', marginBottom: '48px' }}>
               <motion.div variants={staggerChild}>
-                <SectionLabel text="02 — Research & Discovery" />
+                <SectionLabel text="02 / Research & Discovery" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <SectionTitle text="Research & Discovery" />
@@ -714,12 +714,12 @@ export default function ClovrCaseStudy() {
                 {
                   finding: '02',
                   title: 'Invisible Patterns',
-                  body: 'Teams resolve deductions one at a time without visibility into recurring patterns. The same retailer may be over-deducting on the same promotion type every quarter — but without aggregated analytics, nobody connects the dots. Root causes stay hidden.',
+                  body: 'Teams resolve deductions one at a time without visibility into recurring patterns. The same retailer may be over-deducting on the same promotion type every quarter, but without aggregated analytics, nobody connects the dots. Root causes stay hidden.',
                 },
                 {
                   finding: '03',
                   title: 'Dispute Window Pressure',
-                  body: 'Most retailer agreements allow 60–90 days to dispute a deduction. With manual validation taking 30–45 minutes per claim and backlogs of hundreds of open deductions, teams triage by dollar amount and let smaller claims expire — accepting preventable losses.',
+                  body: 'Most retailer agreements allow 60–90 days to dispute a deduction. With manual validation taking 30–45 minutes per claim and backlogs of hundreds of open deductions, teams triage by dollar amount and let smaller claims expire, accepting preventable losses.',
                 },
               ].map((item) => (
                 <motion.div
@@ -777,12 +777,12 @@ export default function ClovrCaseStudy() {
 
         <Divider />
 
-        {/* ━━━ 03 — KEY DESIGN DECISIONS ━━━ */}
+        {/* ━━━ 03 / KEY DESIGN DECISIONS ━━━ */}
         <section className="responsive-padding" style={{ padding: '0 48px' }}>
           <StaggerContainer>
             <div style={{ maxWidth: '720px', marginBottom: '48px' }}>
               <motion.div variants={staggerChild}>
-                <SectionLabel text="03 — Key Design Decisions" />
+                <SectionLabel text="03 / Key Design Decisions" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <SectionTitle text="Key Design Decisions" />
@@ -796,8 +796,8 @@ export default function ClovrCaseStudy() {
                   title="Unified Deduction Workspace"
                   challenge="Finance teams waste 60% of validation time just finding the right documents. The deduction record is in one system, the promotion agreement in another, the backup PDF in a retailer portal, and the approval chain in email."
                   decision="Designed a single deduction detail view with a three-panel layout: data table on the left showing all deduction line items, a details panel on the right showing file metadata (filename, size, date, retailer, status), and a dispute modal that surfaces pre-populated reason categories. The user validates and disputes without leaving the screen."
-                  result="Estimated validation time drops from 45 minutes to under 10. The dispute modal pre-populates reason options (Delivery completed, Promotion not planned, Charge not authorized, Spoilage didn't happen, Incorrect backup) — turning a research task into a selection task."
-                  imageLabel="Clovr — Deduction Detail with Dispute Modal"
+                  result="Estimated validation time drops from 45 minutes to under 10. The dispute modal pre-populates reason options (Delivery completed, Promotion not planned, Charge not authorized, Spoilage didn't happen, Incorrect backup), turning a research task into a selection task."
+                  imageLabel="Clovr: Deduction Detail with Dispute Modal"
                   imageSrc="/images/Clovr/Checks Details.png"
                   accentColor={ACCENT}
                 />
@@ -806,10 +806,10 @@ export default function ClovrCaseStudy() {
                 <DecisionCard
                   number="02"
                   title="Promotion Calendar as Gantt Timeline"
-                  challenge="CPG brands run dozens of overlapping promotions across multiple retailers and product lines simultaneously. Existing tools show promotions in flat list views — making it impossible to see scheduling conflicts, coverage gaps, or which products are over-promoted."
+                  challenge="CPG brands run dozens of overlapping promotions across multiple retailers and product lines simultaneously. Existing tools show promotions in flat list views, making it impossible to see scheduling conflicts, coverage gaps, or which products are over-promoted."
                   decision="Designed a Gantt-style promotion calendar with a hierarchical left panel (Retailer → Product Category → SKU) and color-coded timeline bars showing promotion duration and type. A toggle switches between the Gantt view and a bar chart summary. The 'today' marker (red vertical line) anchors temporal context."
-                  result="For the first time, brand managers can see their entire promotion portfolio in one view — identifying overlap, gaps, and concentration risk across retailers and product categories at a glance."
-                  imageLabel="Clovr — Promotion Calendar Gantt View"
+                  result="For the first time, brand managers can see their entire promotion portfolio in one view, identifying overlap, gaps, and concentration risk across retailers and product categories at a glance."
+                  imageLabel="Clovr: Promotion Calendar Gantt View"
                   imageSrc="/images/Clovr/Promotion Calendar.png"
                   accentColor={ACCENT}
                 />
@@ -819,9 +819,9 @@ export default function ClovrCaseStudy() {
                   number="03"
                   title="Dashboard as Financial Command Center"
                   challenge="Finance teams need to answer different questions at different times: 'How much are we spending on promotions this month?' vs. 'Which retailer is costing us the most in deductions?' vs. 'Where are our checks stuck?' Existing dashboards force all this into a single undifferentiated view."
-                  decision="Designed a tabbed dashboard architecture with 7 category tabs (Promotions, Spoils, Slotting, Fines, MCBs, Marketing, Misc) — each showing category-specific metrics. The Promotions tab leads with a calendar bar chart, top line items, spend by retailer, and a deduction-type breakdown donut chart. Alert banners surface unresolved items requiring immediate attention."
+                  decision="Designed a tabbed dashboard architecture with 7 category tabs (Promotions, Spoils, Slotting, Fines, MCBs, Marketing, Misc), each showing category-specific metrics. The Promotions tab leads with a calendar bar chart, top line items, spend by retailer, and a deduction-type breakdown donut chart. Alert banners surface unresolved items requiring immediate attention."
                   result="The tabbed structure lets each team member navigate to their concern without wading through irrelevant data. The alert banners ensure critical items (unprocessed forms, incomplete setup) never get buried below the fold."
-                  imageLabel="Clovr — Promotions Dashboard"
+                  imageLabel="Clovr: Promotions Dashboard"
                   imageSrc="/images/Clovr/Sales Performance Forecast - Card.png"
                   accentColor={ACCENT}
                 />
@@ -830,10 +830,10 @@ export default function ClovrCaseStudy() {
                 <DecisionCard
                   number="04"
                   title="Mid-Market Positioning Over Enterprise Feature Parity"
-                  challenge="The five incumbent TPM platforms (Vividly, CPGvision, Promomash, HighRadius, Cresicor) all compete on feature completeness for enterprise accounts. The instinct when designing a new entrant is to match their feature lists while making the UI cleaner. That approach produces a better-looking product positioned identically — competing for the same $30K+ contracts against entrenched vendors."
-                  decision="Designed Clovr explicitly for the $10M–$200M revenue tier. This meant deliberately cutting features that mid-market teams don't have the headcount to operate — advanced forecasting models, multi-org hierarchies, broker portals — and investing depth in the three workflows where mid-market teams lose the most money: deduction validation, dispute management, and promotion calendar clarity. Every enterprise feature excluded funded a mid-market usability improvement."
-                  result="The competitive gap isn't capability — it's operational fit. A five-person CPG finance team doesn't need a system that requires a dedicated TPM administrator. The mid-market tier is currently served by spreadsheets and ERP exports because existing tools are overbuilt for their needs. Clovr's information architecture is organized around how a small finance team actually divides work, not how an enterprise license structure maps to a software seat."
-                  imageLabel="Clovr — Checks Database Overview"
+                  challenge="The five incumbent TPM platforms (Vividly, CPGvision, Promomash, HighRadius, Cresicor) all compete on feature completeness for enterprise accounts. The instinct when designing a new entrant is to match their feature lists while making the UI cleaner. That approach produces a better-looking product positioned identically, competing for the same $30K+ contracts against entrenched vendors."
+                  decision="Designed Clovr explicitly for the $10M–$200M revenue tier. This meant deliberately cutting features that mid-market teams don't have the headcount to operate (advanced forecasting models, multi-org hierarchies, broker portals) and investing depth in the three workflows where mid-market teams lose the most money: deduction validation, dispute management, and promotion calendar clarity. Every enterprise feature excluded funded a mid-market usability improvement."
+                  result="The competitive gap isn't capability. It's operational fit. A five-person CPG finance team doesn't need a system that requires a dedicated TPM administrator. The mid-market tier is currently served by spreadsheets and ERP exports because existing tools are overbuilt for their needs. Clovr's information architecture is organized around how a small finance team actually divides work, not how an enterprise license structure maps to a software seat."
+                  imageLabel="Clovr: Checks Database Overview"
                   imageSrc="/images/Clovr/Checks Database.png"
                   accentColor={ACCENT}
                 />
@@ -844,19 +844,19 @@ export default function ClovrCaseStudy() {
 
         <Divider />
 
-        {/* ━━━ 04 — THE SOLUTION ━━━ */}
+        {/* ━━━ 04 / THE SOLUTION ━━━ */}
         <section className="responsive-padding" style={{ padding: '0 48px' }}>
           <StaggerContainer>
             <div style={{ maxWidth: '720px', marginBottom: '64px' }}>
               <motion.div variants={staggerChild}>
-                <SectionLabel text="04 — The Solution" />
+                <SectionLabel text="04 / The Solution" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <SectionTitle text="The Solution" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <BodyText>
-                  Clovr is a trade promotion management and deduction recovery platform designed for mid-market CPG brands — companies doing $10M–$200M in revenue that can&rsquo;t afford enterprise tools like SAP TPM but can&rsquo;t survive on spreadsheets. The platform unifies promotion planning, deduction validation, dispute management, sales forecasting, and retailer analytics into a single workspace — with the goal of recovering the 5–10% of trade spend that brands currently lose to invalid deductions.
+                  Clovr is a trade promotion management and deduction recovery platform designed for mid-market CPG brands, companies doing $10M–$200M in revenue that can&rsquo;t afford enterprise tools like SAP TPM but can&rsquo;t survive on spreadsheets. The platform unifies promotion planning, deduction validation, dispute management, sales forecasting, and retailer analytics into a single workspace, with the goal of recovering the 5–10% of trade spend that brands currently lose to invalid deductions.
                 </BodyText>
               </motion.div>
             </div>
@@ -881,19 +881,19 @@ export default function ClovrCaseStudy() {
 
         <Divider />
 
-        {/* ━━━ 05 — INFORMATION ARCHITECTURE ━━━ */}
+        {/* ━━━ 05 / INFORMATION ARCHITECTURE ━━━ */}
         <section className="responsive-padding" style={{ padding: '0 48px' }}>
           <StaggerContainer>
             <div style={{ maxWidth: '720px', marginBottom: '48px' }}>
               <motion.div variants={staggerChild}>
-                <SectionLabel text="05 — Information Architecture" />
+                <SectionLabel text="05 / Information Architecture" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <SectionTitle text="Information Architecture" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <BodyText>
-                  The navigation organizes the platform by functional domain rather than data type. The sidebar groups: Dashboard (aggregate view), Check Library (reconciliation), Deductions (validation and disputes), Promotion (Calendar and Measurement), Forecast (revenue projections), Products (catalog management), and Retailer (relationship management). This structure mirrors how CPG finance teams actually divide responsibilities — the person managing deductions isn&rsquo;t the same person planning promotions.
+                  The navigation organizes the platform by functional domain rather than data type. The sidebar groups: Dashboard (aggregate view), Check Library (reconciliation), Deductions (validation and disputes), Promotion (Calendar and Measurement), Forecast (revenue projections), Products (catalog management), and Retailer (relationship management). This structure mirrors how CPG finance teams actually divide responsibilities, the person managing deductions isn&rsquo;t the same person planning promotions.
                 </BodyText>
               </motion.div>
             </div>
@@ -907,12 +907,12 @@ export default function ClovrCaseStudy() {
                 {
                   title: 'Financial Operations',
                   subtitle: 'Dashboard · Check Library · Deductions',
-                  body: 'Revenue-facing views. The dashboard provides aggregate spend visibility. Check Library tracks reconciliation status. Deductions is where validation and dispute work happens — the highest-traffic section for finance teams.',
+                  body: 'Revenue-facing views. The dashboard provides aggregate spend visibility. Check Library tracks reconciliation status. Deductions is where validation and dispute work happens, the highest-traffic section for finance teams.',
                 },
                 {
                   title: 'Promotion Management',
                   subtitle: 'Calendar · Measurement',
-                  body: 'Planning-facing views. The Gantt calendar handles promotion scheduling and conflict detection. Measurement provides post-promotion analytics — comparing planned vs. actual lift to evaluate ROI.',
+                  body: 'Planning-facing views. The Gantt calendar handles promotion scheduling and conflict detection. Measurement provides post-promotion analytics, comparing planned vs. actual lift to evaluate ROI.',
                 },
                 {
                   title: 'Data & Relationships',
@@ -973,19 +973,19 @@ export default function ClovrCaseStudy() {
 
         <Divider />
 
-        {/* ━━━ 06 — COMPONENT PATTERNS ━━━ */}
+        {/* ━━━ 06 / COMPONENT PATTERNS ━━━ */}
         <section className="responsive-padding" style={{ padding: '0 48px' }}>
           <StaggerContainer>
             <div style={{ maxWidth: '720px', marginBottom: '48px' }}>
               <motion.div variants={staggerChild}>
-                <SectionLabel text="06 — Component Patterns" />
+                <SectionLabel text="06 / Component Patterns" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <SectionTitle text="Component Patterns" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <BodyText>
-                  The platform handles extreme data density — product catalogs with hundreds of SKUs, deduction tables with thousands of line items, and promotion timelines spanning 12+ months. Three core component patterns maintain consistency while handling this complexity: metric cards for at-a-glance KPIs, data tables with advanced filtering for bulk operations, and the Gantt timeline for temporal visualization.
+                  The platform handles extreme data density: product catalogs with hundreds of SKUs, deduction tables with thousands of line items, and promotion timelines spanning 12+ months. Three core component patterns maintain consistency while handling this complexity: metric cards for at-a-glance KPIs, data tables with advanced filtering for bulk operations, and the Gantt timeline for temporal visualization.
                 </BodyText>
               </motion.div>
             </div>
@@ -1063,12 +1063,12 @@ export default function ClovrCaseStudy() {
 
         <Divider />
 
-        {/* ━━━ 07 — OUTCOME & REFLECTION ━━━ */}
+        {/* ━━━ 07 / OUTCOME & REFLECTION ━━━ */}
         <section className="responsive-padding" style={{ padding: '0 48px' }}>
           <StaggerContainer>
             <div style={{ maxWidth: '720px', marginBottom: '48px' }}>
               <motion.div variants={staggerChild}>
-                <SectionLabel text="07 — Outcome & Reflection" />
+                <SectionLabel text="07 / Outcome & Reflection" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <SectionTitle text="Outcome & Reflection" />
@@ -1076,7 +1076,7 @@ export default function ClovrCaseStudy() {
               <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
                 <motion.div variants={staggerChild}>
                   <BodyText>
-                    Clovr is a validated platform design for a category with consolidation opportunity. The five incumbent TPM tools compete exclusively for enterprise accounts at $30K–$200K/year. The $10M–$200M revenue tier — mid-market CPG brands — has no purpose-built option and is currently served by spreadsheets and ERP exports. Every design decision was made against a specific failure mode in the competitive landscape: fragmented data across four to six systems per deduction, invisible patterns in retailer over-deduction behavior, and dispute windows that expire while teams are still manually validating claims they could have disputed weeks earlier.
+                    Clovr is a validated platform design for a category with consolidation opportunity. The five incumbent TPM tools compete exclusively for enterprise accounts at $30K–$200K/year. The $10M–$200M revenue tier (mid-market CPG brands) has no purpose-built option and is currently served by spreadsheets and ERP exports. Every design decision was made against a specific failure mode in the competitive landscape: fragmented data across four to six systems per deduction, invisible patterns in retailer over-deduction behavior, and dispute windows that expire while teams are still manually validating claims they could have disputed weeks earlier.
                   </BodyText>
                 </motion.div>
               </div>
@@ -1146,7 +1146,7 @@ export default function ClovrCaseStudy() {
               <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
                 {[
                   'Conduct usability testing with 3–5 CPG finance teams to validate whether the three-panel deduction layout actually reduces validation time. The 45-to-10 minute estimate is based on workflow analysis, not measured task completion.',
-                  'Design an automated deduction matching flow using AI suggestions — the current dispute modal requires manual reason selection, but pattern detection could pre-fill the most likely dispute reason based on historical data for that retailer and promotion type.',
+                  'Design an automated deduction matching flow using AI suggestions, the current dispute modal requires manual reason selection, but pattern detection could pre-fill the most likely dispute reason based on historical data for that retailer and promotion type.',
                   'Build a deduction aging dashboard showing how long each open claim has been sitting relative to the dispute window deadline. Time-pressure visualization would help teams prioritize claims about to expire over recently received ones.',
                   'Run structured usability sessions with 3–5 CPG finance teams to validate the three-panel deduction layout under real workflow conditions. The 45-to-under-10-minute estimate is grounded in workflow analysis, but measured task completion data would either confirm the design or reveal where the layout breaks down at speed.',
                 ].map((item, i) => (

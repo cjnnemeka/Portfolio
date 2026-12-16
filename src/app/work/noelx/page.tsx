@@ -370,7 +370,7 @@ function DecisionCard({
         gridTemplateColumns: '1fr 1fr',
         gap: '0px',
       }}>
-        {/* Left column — Challenge */}
+        {/* Left column / Challenge */}
         <div style={{ paddingRight: '40px' }}>
           <span style={{
             fontFamily: 'var(--font-mono)',
@@ -395,7 +395,7 @@ function DecisionCard({
           </p>
         </div>
 
-        {/* Right column — Decision + Result */}
+        {/* Right column / Decision + Result */}
         <div style={{
           borderLeft: `2px solid ${accentColor}`,
           paddingLeft: '40px',
@@ -615,10 +615,10 @@ export default function NoelXCaseStudy() {
             }}
           >
             {[
-              { label: 'Role', value: 'Solo — Design, Architecture, Dev' },
+              { label: 'Role', value: 'Solo: Design, Architecture, Dev' },
               { label: 'Timeline', value: '2 months' },
               { label: 'Stack', value: 'Next.js · Node · PostgreSQL · Anthropic API' },
-              { label: 'Status', value: 'Live — noelx.co' },
+              { label: 'Status', value: 'Live: noelx.co' },
             ].map((item) => (
               <div key={item.label}>
                 <p style={{
@@ -733,7 +733,7 @@ export default function NoelXCaseStudy() {
           className="responsive-padding"
           style={{ padding: '0 48px 120px 48px' }}
         >
-          <ParallaxImage label="NoelX — Hero / Marketing Site Screenshot" aspect="16 / 8" src="/images/noelx/dashboard-overview.png" />
+          <ParallaxImage label="NoelX: Hero / Marketing Site Screenshot" aspect="16 / 8" src="/images/noelx/dashboard-overview.png" />
         </motion.section>
 
         {/* ━━━ THE PROBLEM ━━━ */}
@@ -741,7 +741,7 @@ export default function NoelXCaseStudy() {
           <StaggerContainer>
             <div style={{ maxWidth: '720px' }}>
               <motion.div variants={staggerChild}>
-                <SectionLabel text="01 — The Problem" />
+                <SectionLabel text="01 / The Problem" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <SectionTitle text="Med spas are hemorrhaging revenue from patients who already walked in the door." />
@@ -749,7 +749,7 @@ export default function NoelXCaseStudy() {
               <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
                 <motion.div variants={staggerChild}>
                   <BodyText>
-                    Medical spas generating $1M–$3M/year have 500+ patients in their database. At any given time, 150+ of those patients have lapsed — 90+ days since their last visit. These aren't lost leads. They already paid, already liked the service, and already gave their contact info. They just drifted away.
+                    Medical spas generating $1M–$3M/year have 500+ patients in their database. At any given time, 150+ of those patients have lapsed, 90+ days since their last visit. These aren't lost leads. They already paid, already liked the service, and already gave their contact info. They just drifted away.
                   </BodyText>
                 </motion.div>
                 <motion.div variants={staggerChild}>
@@ -759,7 +759,7 @@ export default function NoelXCaseStudy() {
                 </motion.div>
                 <motion.div variants={staggerChild}>
                   <BodyText>
-                    The core insight: the patients are already in the database. The spa already paid to acquire them. What's missing isn't leads or ads — it's infrastructure that automatically catches, recovers, and retains patients without anyone lifting a finger.
+                    The core insight: the patients are already in the database. The spa already paid to acquire them. What's missing isn't leads or ads: it's infrastructure that automatically catches, recovers, and retains patients without anyone lifting a finger.
                   </BodyText>
                 </motion.div>
               </div>
@@ -774,7 +774,7 @@ export default function NoelXCaseStudy() {
           <StaggerContainer>
             <div style={{ maxWidth: '720px', marginBottom: '64px' }}>
               <motion.div variants={staggerChild}>
-                <SectionLabel text="02 — Strategic Positioning" />
+                <SectionLabel text="02 / Strategic Positioning" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <SectionTitle text="Infrastructure, not agency." />
@@ -782,12 +782,12 @@ export default function NoelXCaseStudy() {
               <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
                 <motion.div variants={staggerChild}>
                   <BodyText>
-                    The initial concept was a reactivation service — "we'll get your lapsed patients back." One function, evaluated monthly on a number. This is the agency model. It creates a fragile relationship: every month is a performance review.
+                    The initial concept was a reactivation service. "we'll get your lapsed patients back." One function, evaluated monthly on a number. This is the agency model. It creates a fragile relationship: every month is a performance review.
                   </BodyText>
                 </motion.div>
                 <motion.div variants={staggerChild}>
                   <BodyText>
-                    The reframe: NoelX is infrastructure the practice runs on — like their PMS or payment processor. Nobody cancels Stripe because it "only processed 30 payments this month." This decision cascaded through every other product decision — pricing ($2,997/month justified as always-on infrastructure), guarantees (operational, not performance-based), and churn prevention (infrastructure doesn't get monthly performance reviews).
+                    The reframe: NoelX is infrastructure the practice runs on, like their PMS or payment processor. Nobody cancels Stripe because it "only processed 30 payments this month." This decision cascaded through every other product decision ,  pricing ($2,997/month justified as always-on infrastructure), guarantees (operational, not performance-based), and churn prevention (infrastructure doesn't get monthly performance reviews).
                   </BodyText>
                 </motion.div>
               </div>
@@ -809,7 +809,7 @@ export default function NoelXCaseStudy() {
                 {
                   layer: '02',
                   title: 'Lapse Interception',
-                  desc: 'Every month, patients cross the 90-day threshold. The system catches them automatically within days of lapsing — before they find another provider. Prevents the lapsed pool from rebuilding.',
+                  desc: 'Every month, patients cross the 90-day threshold. The system catches them automatically within days of lapsing, before they find another provider. Prevents the lapsed pool from rebuilding.',
                 },
                 {
                   layer: '03',
@@ -876,7 +876,7 @@ export default function NoelXCaseStudy() {
           <StaggerContainer>
             <div style={{ maxWidth: '720px', marginBottom: '48px' }}>
               <motion.div variants={staggerChild}>
-                <SectionLabel text="03 — Key Design Decisions" />
+                <SectionLabel text="03 / Key Design Decisions" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <SectionTitle text="Key Design Decisions" />
@@ -890,9 +890,9 @@ export default function NoelXCaseStudy() {
                   title="Dashboard: Bento Grid with Revenue Hero"
                   accentColor="#D4A843"
                   challenge="Med spa owners are non-technical and time-pressed. They log in asking one question: 'Is NoelX making me money?' The answer must be obvious within 2 seconds."
-                  decision="Asymmetric bento grid layout. Revenue hero card dominates row 1 at 3x the size of supporting elements. Monthly AI-generated narrative summary explains performance in plain language. Progressive disclosure — aggregate metrics on homepage, campaign detail on click, full conversation on drill-down."
+                  decision="Asymmetric bento grid layout. Revenue hero card dominates row 1 at 3x the size of supporting elements. Monthly AI-generated narrative summary explains performance in plain language. Progressive disclosure: aggregate metrics on homepage, campaign detail on click, full conversation on drill-down."
                   result="The owner sees revenue impact first, trend context second, real-time activity third. No information overload. The dashboard builds confidence, not anxiety."
-                  imageLabel="NoelX — Dashboard Bento Grid Layout"
+                  imageLabel="NoelX: Dashboard Bento Grid Layout"
                   imageSrc="/images/noelx/dashboard-overview.png"
                 />
               </motion.div>
@@ -901,10 +901,10 @@ export default function NoelXCaseStudy() {
                   number="02"
                   title="Light Mode over Dark Theme"
                   accentColor="#D4A843"
-                  challenge="Initial build used a dark theme (Carbon Amber — charcoal with gold accents). After evaluating against reference products, the aesthetic felt like a developer tool, not a wellness business dashboard."
+                  challenge="Initial build used a dark theme (Carbon Amber, charcoal with gold accents). After evaluating against reference products, the aesthetic felt like a developer tool, not a wellness business dashboard."
                   decision="Shifted to light mode with warm neutrals (off-white #F9F8F6, warm gray borders, charcoal text). Retained the amber accent sparingly for active states and key CTAs. The ICP is a 35–55 year old med spa owner, not a SaaS engineer."
                   result="The dashboard conveys premium-but-approachable. Amber works as a highlight, not a wash. Matches the $3K/month price point expectation."
-                  imageLabel="NoelX — Light vs Dark Theme Comparison"
+                  imageLabel="NoelX: Light vs Dark Theme Comparison"
                   imageSrc="/images/noelx/MacBook_Mockup.png"
                 />
               </motion.div>
@@ -916,7 +916,7 @@ export default function NoelXCaseStudy() {
                   challenge="TCPA compliance requires the spa to have legal defensibility over every message sent. The AI generates message templates, but the spa needs to approve them."
                   decision="Built a campaign approval view showing sample messages with real merge fields populated (patient first name + last initial, treatment type, spa name). The owner sees exactly what the final message looks like before anything sends."
                   result="Three purposes in one screen: legal defensibility, client confidence (no black box), and quality control for tone matching. Compliance becomes a trust-building feature, not a friction point."
-                  imageLabel="NoelX — Campaign Approval Screen"
+                  imageLabel="NoelX: Campaign Approval Screen"
                   imageSrc="/images/noelx/campaign-detail.png"
                 />
               </motion.div>
@@ -925,10 +925,10 @@ export default function NoelXCaseStudy() {
                   number="04"
                   title="Three-Layer Architecture as Lifecycle Infrastructure"
                   accentColor="#D4A843"
-                  challenge="The obvious MVP is a one-shot reactivation blast — send a campaign to every lapsed patient and see who books. Early validation showed this works once. Practices running a single reactivation campaign get a spike in week one, then revert to baseline within 60 days. One-time recovery doesn't prevent the next cohort from lapsing."
-                  decision="Three-layer architecture: Backlog Recovery reactivates patients already lapsed — immediate ROI, targeting the 150+ dormant patients already in the database. Lapse Interception catches patients before they cross the 90-day threshold — automated, running continuously as new patients age. Post-Visit Retention follows up after every appointment — satisfaction check, rebooking prompt, next-treatment recommendation. Each layer activates as the previous one saturates."
-                  result="NoelX is always doing work, not responding to commands. A practice running for six months has Layer 1 winding down, Layer 2 running continuously, and Layer 3 building a retention habit after every visit. Churn from 'we've already recovered everyone' becomes structurally impossible — the system is always ahead of the next cohort. The three-layer design is what makes the $3K/month infrastructure pricing defensible: it's not a campaign spend, it's a system that compounds."
-                  imageLabel="NoelX — Three-Layer Patient Retention System"
+                  challenge="The obvious MVP is a one-shot reactivation blast, send a campaign to every lapsed patient and see who books. Early validation showed this works once. Practices running a single reactivation campaign get a spike in week one, then revert to baseline within 60 days. One-time recovery doesn't prevent the next cohort from lapsing."
+                  decision="Three-layer architecture: Backlog Recovery reactivates patients already lapsed, immediate ROI, targeting the 150+ dormant patients already in the database. Lapse Interception catches patients before they cross the 90-day threshold ,  automated, running continuously as new patients age. Post-Visit Retention follows up after every appointment: satisfaction check, rebooking prompt, next-treatment recommendation. Each layer activates as the previous one saturates."
+                  result="NoelX is always doing work, not responding to commands. A practice running for six months has Layer 1 winding down, Layer 2 running continuously, and Layer 3 building a retention habit after every visit. Churn from 'we've already recovered everyone' becomes structurally impossible, the system is always ahead of the next cohort. The three-layer design is what makes the $3K/month infrastructure pricing defensible: it's not a campaign spend, it's a system that compounds."
+                  imageLabel="NoelX: Three-Layer Patient Retention System"
                   imageSrc="/images/noelx/dashboard-overview.png"
                 />
               </motion.div>
@@ -956,7 +956,7 @@ export default function NoelXCaseStudy() {
                 onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = 'rgba(212, 168, 67, 0.12)')}
                 onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = 'transparent')}
               >
-                See how these decisions shipped — explore the design system
+                See how these decisions shipped, explore the design system
                 <span style={{ fontSize: '14px' }}>→</span>
               </Link>
             </motion.div>
@@ -965,12 +965,12 @@ export default function NoelXCaseStudy() {
 
         <Divider />
 
-        {/* ━━━ THE SOLUTION — SCREENS ━━━ */}
+        {/* ━━━ THE SOLUTION / SCREENS ━━━ */}
         <section className="responsive-padding" style={{ padding: '0 48px' }}>
           <StaggerContainer>
             <div style={{ maxWidth: '720px', marginBottom: '64px' }}>
               <motion.div variants={staggerChild}>
-                <SectionLabel text="04 — The Solution" />
+                <SectionLabel text="04 / The Solution" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <SectionTitle text="A 10-module system designed, architected, and built from zero." />
@@ -997,7 +997,7 @@ export default function NoelXCaseStudy() {
               />
             </motion.div>
 
-            {/* CTA — design system reference */}
+            {/* CTA / design system reference */}
             <motion.div
               variants={staggerChild}
               style={{
@@ -1033,7 +1033,7 @@ export default function NoelXCaseStudy() {
                   lineHeight: 1.3,
                   color: 'var(--text-primary)',
                 }}>
-                  Every screen above is built from a documented system — warm neutrals, an amber brand, six classification roles, a dark sidebar anchoring a light canvas. See it in full.
+                  Every screen above is built from a documented system: warm neutrals, an amber brand, six classification roles, a dark sidebar anchoring a light canvas. See it in full.
                 </p>
               </div>
               <Link
@@ -1077,7 +1077,7 @@ export default function NoelXCaseStudy() {
           <StaggerContainer>
             <div style={{ maxWidth: '720px', marginBottom: '48px' }}>
               <motion.div variants={staggerChild}>
-                <SectionLabel text="05 — AI Integration" />
+                <SectionLabel text="05 / AI Integration" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <SectionTitle text="Two-tier classification with a de-identification pipeline." />
@@ -1090,7 +1090,7 @@ export default function NoelXCaseStudy() {
                 </motion.div>
                 <motion.div variants={staggerChild}>
                   <BodyText>
-                    Before any text reaches the AI, patient names are stripped and replaced with [PATIENT]. No phone numbers or identifiers in API calls. No PHI reaches the model — only anonymous text strings. De-identification has zero impact on classification quality, validated during development.
+                    Before any text reaches the AI, patient names are stripped and replaced with [PATIENT]. No phone numbers or identifiers in API calls. No PHI reaches the model, only anonymous text strings. De-identification has zero impact on classification quality, validated during development.
                   </BodyText>
                 </motion.div>
               </div>
@@ -1216,14 +1216,14 @@ export default function NoelXCaseStudy() {
           <StaggerContainer>
             <div style={{ maxWidth: '720px', marginBottom: '48px' }}>
               <motion.div variants={staggerChild}>
-                <SectionLabel text="06 — Design Under Constraint" />
+                <SectionLabel text="06 / Design Under Constraint" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <SectionTitle text="Three compliance frameworks shaped every interaction." />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <BodyText>
-                  Healthcare communication operates in a regulated environment. Every design decision passed through three filters simultaneously: TCPA (telecommunications law), HIPAA (healthcare data privacy), and Twilio A2P 10DLC (carrier registration). Compliance wasn't a checkbox — it was a design material.
+                  Healthcare communication operates in a regulated environment. Every design decision passed through three filters simultaneously: TCPA (telecommunications law), HIPAA (healthcare data privacy), and Twilio A2P 10DLC (carrier registration). Compliance wasn't a checkbox. It was a design material.
                 </BodyText>
               </motion.div>
             </div>
@@ -1309,7 +1309,7 @@ export default function NoelXCaseStudy() {
           <StaggerContainer>
             <div style={{ maxWidth: '720px', marginBottom: '48px' }}>
               <motion.div variants={staggerChild}>
-                <SectionLabel text="07 — Outcome & Reflection" />
+                <SectionLabel text="07 / Outcome & Reflection" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <SectionTitle text="Shipped. Live. Learning." />
@@ -1317,7 +1317,7 @@ export default function NoelXCaseStudy() {
               <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
                 <motion.div variants={staggerChild}>
                   <BodyText>
-                    NoelX is live at noelx.co. The complete system — 10 modules, 25 API routes, AI classification pipeline, Stripe billing, Twilio SMS, HIPAA-compliant infrastructure — was designed, architected, and built solo. Currently in early customer acquisition.
+                    NoelX is live at noelx.co. The complete system (10 modules, 25 API routes, AI classification pipeline, Stripe billing, Twilio SMS, HIPAA-compliant infrastructure) was designed, architected, and built solo. Currently in early customer acquisition.
                   </BodyText>
                 </motion.div>
                 <motion.div variants={staggerChild}>
@@ -1391,7 +1391,7 @@ export default function NoelXCaseStudy() {
               </h3>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
                 {[
-                  'Integrate directly with PMS APIs (Zenoti, Boulevard) instead of CSV uploads — the manual refresh creates unnecessary friction.',
+                  'Integrate directly with PMS APIs (Zenoti, Boulevard) instead of CSV uploads, the manual refresh creates unnecessary friction.',
                   'Build the design system as a shared component library from day one rather than extracting patterns after the fact.',
                   'Conduct more structured user testing with actual med spa owners during the dashboard design phase rather than relying on competitive analysis.',
                 ].map((item, i) => (

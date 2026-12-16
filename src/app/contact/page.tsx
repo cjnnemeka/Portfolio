@@ -111,7 +111,7 @@ export default function Contact() {
               Get in Touch
             </motion.p>
 
-            {/* Headline — line-by-line reveal */}
+            {/* Headline / line-by-line reveal */}
             {['Let\u2019s build', 'something', 'together.'].map((line, i) => (
               <div key={line} style={{ overflow: 'hidden' }}>
                 <motion.h1
@@ -141,7 +141,7 @@ export default function Contact() {
               maxWidth: '360px',
               marginTop: '28px',
             }}>
-              Whether you&rsquo;re looking for a product designer who can also build, or you just want to talk shop — I&rsquo;d love to hear from you.
+              If you have something that needs building and no team to build it, tell me what it is and I&rsquo;ll tell you what it takes. If it&rsquo;s a bad idea I&rsquo;ll tell you that instead, which is faster for both of us.
             </motion.p>
 
             {/* Divider */}
@@ -238,7 +238,7 @@ export default function Contact() {
             </div>
           </motion.div>
 
-          {/* ━━━ RIGHT COLUMN — FORM ━━━ */}
+          {/* ━━━ RIGHT COLUMN / FORM ━━━ */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}

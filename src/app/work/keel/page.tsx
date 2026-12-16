@@ -290,7 +290,7 @@ function StickyThesisBar({
             padding: '12px 0',
           }}
         >
-          Keel catches AI-generated design-system violations before they ship — invented tokens, off-scale spacing, invented shadows. Humans always approve.
+          Keel catches AI-generated design-system violations before they ship: invented tokens, off-scale spacing, invented shadows. Humans always approve.
         </p>
         <button
           onClick={() => setDismissed(true)}
@@ -703,42 +703,42 @@ const DEMO_STEPS: DemoStep[] = [
     number: '01',
     title: 'Monday morning',
     image: '/images/Keel/drift-dashboard-light.png',
-    alt: 'Keel drift dashboard — Meridian at 62/100 with nine drift issues',
+    alt: 'Keel drift dashboard: Meridian at 62/100 with nine drift issues',
     body: 'Maya opens Keel. Nine drift issues since Monday. Health 62/100. Three red high-severity rows at the top.',
   },
   {
     number: '02',
     title: 'See the drift',
     image: '/images/Keel/drift-detail-dark.png',
-    alt: 'Drift detail — documentation, tokens, and component source diffed in three columns',
-    body: 'Click the first row. Textarea.tsx references input-border — a token that sounds right and isn’t defined anywhere. Three columns side-by-side show docs, tokens, and component source. Orange ≠ markers mark the disagreement.',
+    alt: 'Drift detail: documentation, tokens, and component source diffed in three columns',
+    body: 'Click the first row. Textarea.tsx references input-border, a token that sounds right and isn’t defined anywhere. Three columns side-by-side show docs, tokens, and component source. Orange ≠ markers mark the disagreement.',
   },
   {
     number: '03',
     title: 'Parity check runs',
     image: '/images/Keel/parity-pass-light.png',
-    alt: 'Parity check passing — 23 rules across 6 categories, no violations',
+    alt: 'Parity check passing: 23 rules across 6 categories, no violations',
     body: 'Improver pulls retrieval context from similar components via Voyage embeddings. The parity checker runs the fix against the foundation: 23 rules across 6 categories. No violations.',
   },
   {
     number: '04',
     title: 'Policy routes it',
     image: '/images/Keel/policy-light.png',
-    alt: 'Trust-level policy engine — per-action routing',
+    alt: 'Trust-level policy engine: per-action routing',
     body: 'The policy engine decides what happens next. A one-class token swap on an undefined reference routes to Draft PR, not auto-merge. Conservative by default. Ownership stays human.',
   },
   {
     number: '05',
     title: 'The proposal renders',
     image: '/images/Keel/improver-proposal-dark.png',
-    alt: 'Improver proposal — rationale, parity pass, policy decision, and live preview',
+    alt: 'Improver proposal: rationale, parity pass, policy decision, and live preview',
     body: 'Rationale: replace undefined input-border with documented border token. Parity: pass. Policy: Draft PR. Live preview of the compiled component renders inline. Accept, Reject, or ignore.',
   },
   {
     number: '06',
     title: 'Accept',
     image: '/images/Keel/timeline-dark.png',
-    alt: 'Supervision timeline — new pending row added',
+    alt: 'Supervision timeline: new pending row added',
     body: 'Toast. Panel collapses. A new pending row lands at the top of the supervision timeline, timestamped seconds ago. Detection to resolution in six clicks.',
   },
 ]
@@ -1060,7 +1060,7 @@ export default function KeelCaseStudy() {
               Generation is getting faster. Review isn&rsquo;t. Keel is the governance layer that catches what AI ships before it lands in your design system.
             </motion.p>
 
-            {/* TL;DR — the whole product in one line */}
+            {/* TL;DR / the whole product in one line */}
             <motion.p
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
@@ -1078,7 +1078,7 @@ export default function KeelCaseStudy() {
               Connect a design system <span style={{ color: ACCENT, margin: '0 6px' }}>→</span> Keel watches every AI-authored PR <span style={{ color: ACCENT, margin: '0 6px' }}>→</span> bad code never ships.
             </motion.p>
 
-            {/* FOR — target audience */}
+            {/* FOR / target audience */}
             <motion.p
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
@@ -1116,7 +1116,7 @@ export default function KeelCaseStudy() {
               { label: 'Role', value: 'Product Designer & Builder' },
               { label: 'Timeline', value: '2026' },
               { label: 'Tools', value: 'Next.js, TypeScript, Tailwind, Postgres, Anthropic API' },
-              { label: 'Type', value: 'AI-Native — Live Demo' },
+              { label: 'Type', value: 'AI-Native: Live Demo' },
             ].map((item) => (
               <div key={item.label}>
                 <p style={{
@@ -1260,13 +1260,13 @@ export default function KeelCaseStudy() {
                 lineHeight: 1.6,
                 color: 'var(--text-primary)',
               }}>
-                Keel watches AI-generated pull requests against your design system. Before the code can ship, it checks that every referenced token actually exists, every spacing value lands on your scale (4/8/12, not <code style={{ fontFamily: 'var(--font-mono)', fontSize: '0.92em', color: ACCENT, background: 'rgba(29, 78, 216, 0.10)', padding: '1px 6px', borderRadius: '4px' }}>p-7</code>), and no shadows, colors, or radii were invented. When Keel finds a violation, it proposes a fix using the correct token and asks you — auto-merge, draft PR, or reject. Every decision lands in an auditable timeline. Nothing merges without a human.
+                Keel watches AI-generated pull requests against your design system. Before the code can ship, it checks that every referenced token actually exists, every spacing value lands on your scale (4/8/12, not <code style={{ fontFamily: 'var(--font-mono)', fontSize: '0.92em', color: ACCENT, background: 'rgba(29, 78, 216, 0.10)', padding: '1px 6px', borderRadius: '4px' }}>p-7</code>), and no shadows, colors, or radii were invented. When Keel finds a violation, it proposes a fix using the correct token and asks you: auto-merge, draft PR, or reject. Every decision lands in an auditable timeline. Nothing merges without a human.
               </motion.p>
             </div>
           </StaggerContainer>
         </section>
 
-        {/* ━━━ 01 — THE PROBLEM ━━━ */}
+        {/* ━━━ 01 / THE PROBLEM ━━━ */}
         <section id="section-problem" className="responsive-padding" style={{ padding: '0 48px' }}>
           <StaggerContainer>
             <div style={{ maxWidth: '720px' }}>
@@ -1301,7 +1301,7 @@ export default function KeelCaseStudy() {
                   color: 'var(--text-secondary)',
                   maxWidth: '680px',
                 }}>
-                  AI-generated design system code looks right at a glance and is wrong in ways that take twenty minutes to find. An invented shadow value that reads plausibly but isn&rsquo;t in the foundation. Off-scale spacing — <code style={{ fontFamily: 'var(--font-mono)', fontSize: '0.95em', color: 'var(--text-primary)', background: 'var(--bg-secondary)', padding: '1px 6px', borderRadius: '4px' }}>p-7</code> when the scale is 4/8/12/16/20/24. A primitive used where a semantic token should be. A token name that sounds correct and doesn&rsquo;t exist.
+                  AI-generated design system code looks right at a glance and is wrong in ways that take twenty minutes to find. An invented shadow value that reads plausibly but isn&rsquo;t in the foundation. Off-scale spacing: <code style={{ fontFamily: 'var(--font-mono)', fontSize: '0.95em', color: 'var(--text-primary)', background: 'var(--bg-secondary)', padding: '1px 6px', borderRadius: '4px' }}>p-7</code> when the scale is 4/8/12/16/20/24. A primitive used where a semantic token should be. A token name that sounds correct and doesn&rsquo;t exist.
                 </motion.p>
 
                 <motion.p variants={staggerChild} style={{
@@ -1332,7 +1332,7 @@ export default function KeelCaseStudy() {
 
         <Divider />
 
-        {/* ━━━ 02 — THE DESIGN QUESTION (focal moment) ━━━ */}
+        {/* ━━━ 02 / THE DESIGN QUESTION (focal moment) ━━━ */}
         <section
           id="section-question"
           ref={designQuestionRef}
@@ -1392,7 +1392,7 @@ export default function KeelCaseStudy() {
 
         <Divider />
 
-        {/* ━━━ 03 — KEY DECISIONS ━━━ */}
+        {/* ━━━ 03 / KEY DECISIONS ━━━ */}
         <section id="section-decisions" className="responsive-padding" style={{ padding: '0 48px' }}>
           <StaggerContainer>
             <div style={{ maxWidth: '720px', marginBottom: '48px' }}>
@@ -1429,43 +1429,43 @@ export default function KeelCaseStudy() {
             </div>
 
             <ProgressiveDecisionCard
-              challenge="Keel could have shipped three AI-facing modes. Improver (AI fixes existing drift). Assisted (AI helps author new work with real-time parity feedback). 80/20 (AI drafts 80% of a component, human polishes 20%). Shipping all three was feasible. The question wasn't capacity — it was which mode would land the thesis."
+              challenge="Keel could have shipped three AI-facing modes. Improver (AI fixes existing drift). Assisted (AI helps author new work with real-time parity feedback). 80/20 (AI drafts 80% of a component, human polishes 20%). Shipping all three was feasible. The question wasn't capacity. It was which mode would land the thesis."
               decision="Ship Improver first. Cut 80/20. Leave Assisted as a UI stub marked “coming soon.”"
-              result="Improver is the only mode that contradicts the industry narrative. Every other AI tool optimizes generation. Improver optimizes review. It also has the tightest demo: input is existing drift, output is a one-class token swap. Either it works or it doesn't. Assisted and 80/20 would have required imagining AI's output quality at scale — Improver shows one deterministic swap you can verify in the live product. Scope discipline as product design, not as engineering trade-off."
+              result="Improver is the only mode that contradicts the industry narrative. Every other AI tool optimizes generation. Improver optimizes review. It also has the tightest demo: input is existing drift, output is a one-class token swap. Either it works or it doesn't. Assisted and 80/20 would have required imagining AI's output quality at scale, Improver shows one deterministic swap you can verify in the live product. Scope discipline as product design, not as engineering trade-off."
               imageSrc="/images/Keel/improver-proposal-dark.png"
-              imageAlt="Improver proposal — rationale, parity pass, policy decision, and live preview"
+              imageAlt="Improver proposal: rationale, parity pass, policy decision, and live preview"
             />
 
             <ProgressiveDecisionCard
               challenge="When Keel flags drift, the obvious next move is to render both component versions side-by-side and visually diff them. Designers would love it. It would demo well."
               decision="Don't build it. Link to the two versions instead."
-              result="Pixel diffing is a visualization product in itself — rendering both states, computing visual differences, resolving layout ambiguity when the diff spans layout changes. Building a visualization product inside a governance product is scope creep disguised as polish. Link-to-version delivers ninety percent of the insight (here's the change, here's what it replaces, here's why it happened) for ten percent of the engineering. The lesson: scope discipline means noticing when a feature would become its own product."
+              result="Pixel diffing is a visualization product in itself, rendering both states, computing visual differences, resolving layout ambiguity when the diff spans layout changes. Building a visualization product inside a governance product is scope creep disguised as polish. Link-to-version delivers ninety percent of the insight (here's the change, here's what it replaces, here's why it happened) for ten percent of the engineering. The lesson: scope discipline means noticing when a feature would become its own product."
               imageSrc="/images/Keel/drift-detail-dark.png"
-              imageAlt="Drift detail — documentation, tokens, and component source diffed in three columns"
+              imageAlt="Drift detail: documentation, tokens, and component source diffed in three columns"
             />
 
             <ProgressiveDecisionCard
-              challenge="Parity checking — the audit that decides whether AI output conforms to the foundation — could have been probabilistic. Ask a model: “does this output look right?” Model-based checking would catch nuance that a whitelist misses."
+              challenge="Parity checking (the audit that decides whether AI output conforms to the foundation) could have been probabilistic. Ask a model: “does this output look right?” Model-based checking would catch nuance that a whitelist misses."
               decision="Use a deterministic whitelist. Either the token exists in the foundation, or it doesn't. Either the spacing value is on the scale, or it isn't. No probabilistic judgment anywhere in the parity check."
-              result="Probabilistic review fails at exactly the wrong moment. When AI-generated code looks plausible and isn't, a model asked “does this look right?” will often answer yes. That's the whole class of bug Keel exists to catch. Whitelists don't have bad days. When the output is a gate on whether AI-authored code ships, reliability beats sophistication — I picked the boring tool because the boring tool doesn't have bad days."
+              result="Probabilistic review fails at exactly the wrong moment. When AI-generated code looks plausible and isn't, a model asked “does this look right?” will often answer yes. That's the whole class of bug Keel exists to catch. Whitelists don't have bad days. When the output is a gate on whether AI-authored code ships, reliability beats sophistication. I picked the boring tool because the boring tool doesn't have bad days."
               imageSrc="/images/Keel/parity-failing-2-light.png"
-              imageAlt="Parity check failing — whitelist linting catches invented tokens and off-scale spacing"
+              imageAlt="Parity check failing, whitelist linting catches invented tokens and off-scale spacing"
             />
 
             <ProgressiveDecisionCard
-              challenge="The design-systems tool genre is Apple-minimal. Sparse dashboards, generous whitespace, one hero metric per screen. The portfolio instinct — and the quality bar I set against NoelX — was to match that aesthetic. Minimalism reads as refined. Density reads as administrative."
+              challenge="The design-systems tool genre is Apple-minimal. Sparse dashboards, generous whitespace, one hero metric per screen. The portfolio instinct (and the quality bar I set against NoelX) was to match that aesthetic. Minimalism reads as refined. Density reads as administrative."
               decision="Design Keel dense. Ten drift rows visible on the dashboard before the user scrolls, not three. Three columns simultaneously open on the detail view, not sequenced. Twenty-three parity rules on one audit screen, not paginated or accordioned."
-              result="Keel's user is a design systems lead reviewing fifteen AI-authored pull requests a day. They don't want two clicks to know whether something urgent is in the queue. For them, density is an affordance, not clutter. An early sparse prototype read as “Keel has nothing to tell you right now” — the opposite of what the tool is for. The dense version reads as “Keel has been watching.” The harder craft call was arguing against the default aesthetic when the default aesthetic was wrong for this user. Minimalism in a review tool is hostility disguised as taste."
+              result="Keel's user is a design systems lead reviewing fifteen AI-authored pull requests a day. They don't want two clicks to know whether something urgent is in the queue. For them, density is an affordance, not clutter. An early sparse prototype read as “Keel has nothing to tell you right now”, the opposite of what the tool is for. The dense version reads as “Keel has been watching.” The harder craft call was arguing against the default aesthetic when the default aesthetic was wrong for this user. Minimalism in a review tool is hostility disguised as taste."
               imageSrc="/images/Keel/drift-dashboard-dark.png"
-              imageAlt="Keel drift dashboard — dense by design, ten rows visible before scroll"
+              imageAlt="Keel drift dashboard, dense by design, ten rows visible before scroll"
             />
 
             <ProgressiveDecisionCard
-              challenge="Policy configuration is a permissions-shaped interface. The genre default — AWS IAM, role hierarchies, nested rule trees, permission matrices — is administrative, not decisive. My reference bar for this surface was explicit: must feel like Linear or Stripe, not AWS IAM."
-              decision="Flat list of actions. Three trust levels as a segmented control per row. No role hierarchies, no permission grids, no grouped accordions. One screen answers one question — what auto-merges today, what goes to draft PR, what stays suggest-only."
-              result="Permissions matrices fail because the user doesn't know where to look. A flat list forces the UI to answer a specific question, and that forced me into a specific information architecture — actions are rows, trust is the axis, the tool's job is to make “raise the trust on this row” a two-click interaction. The visual simplicity wasn't a stylistic choice. It was a consequence of triaging the user's decision down to a single question. When the IA is right, the visual language is almost free. Simplicity isn't a style — it's the output of clarity."
+              challenge="Policy configuration is a permissions-shaped interface. The genre default (AWS IAM, role hierarchies, nested rule trees, permission matrices) is administrative, not decisive. My reference bar for this surface was explicit: must feel like Linear or Stripe, not AWS IAM."
+              decision="Flat list of actions. Three trust levels as a segmented control per row. No role hierarchies, no permission grids, no grouped accordions. One screen answers one question: what auto-merges today, what goes to draft PR, what stays suggest-only."
+              result="Permissions matrices fail because the user doesn't know where to look. A flat list forces the UI to answer a specific question, and that forced me into a specific information architecture: actions are rows, trust is the axis, the tool's job is to make “raise the trust on this row” a two-click interaction. The visual simplicity wasn't a stylistic choice. It was a consequence of triaging the user's decision down to a single question. When the IA is right, the visual language is almost free. Simplicity isn't a style. It's the output of clarity."
               imageSrc="/images/Keel/policy-light.png"
-              imageAlt="Trust-level policy engine — flat list, segmented control per row"
+              imageAlt="Trust-level policy engine, flat list, segmented control per row"
             />
           </StaggerContainer>
         </section>
@@ -1505,7 +1505,7 @@ export default function KeelCaseStudy() {
                 lineHeight: 1.7,
                 color: 'var(--text-secondary)',
               }}>
-                Keel is a review tool. Every surface-level choice — type, color, spacing, motion — is answering the same question: does this help or hinder the reviewer? Four principles shaped the visual language end-to-end.
+                Keel is a review tool. Every surface-level choice (type, color, spacing, motion) is answering the same question: does this help or hinder the reviewer? Four principles shaped the visual language end-to-end.
               </motion.p>
             </div>
 
@@ -1523,22 +1523,22 @@ export default function KeelCaseStudy() {
                 {
                   label: 'Typography',
                   heading: 'Mono for facts. Body for claims.',
-                  body: 'Numbers, tokens, status labels, severities, IDs — anything machine-truth — gets a monospaced face. Narrative copy gets a humanist sans. The typographic split is a trust signal: the mono items are what Keel found, the body items are how I chose to frame it.',
+                  body: 'Numbers, tokens, status labels, severities, IDs (anything machine-truth) gets a monospaced face. Narrative copy gets a humanist sans. The typographic split is a trust signal: the mono items are what Keel found, the body items are how I chose to frame it.',
                 },
                 {
                   label: 'Color',
                   heading: 'Monochrome page. One accent. One severity scale.',
-                  body: 'The page is grayscale because it is a log. Dark blue marks moments of decision — the accent appears on accepted, pending, ship, and approve. Red/orange/yellow belong to drift severity alone. No color gets spent on decoration because color is a finite resource here, not a palette.',
+                  body: 'The page is grayscale because it is a log. Dark blue marks moments of decision: the accent appears on accepted, pending, ship, and approve. Red/orange/yellow belong to drift severity alone. No color gets spent on decoration because color is a finite resource here, not a palette.',
                 },
                 {
                   label: 'Density',
                   heading: 'Review is dense. Decision is sparse.',
-                  body: 'The dashboard and parity audit show as much as fits — the user is scanning for outliers. The Improver proposal and policy config are spacious — the user is making a call. Density maps to cognitive load, not to aesthetic preference. A sparse review surface would be an anti-feature.',
+                  body: 'The dashboard and parity audit show as much as fits, the user is scanning for outliers. The Improver proposal and policy config are spacious ,  the user is making a call. Density maps to cognitive load, not to aesthetic preference. A sparse review surface would be an anti-feature.',
                 },
                 {
                   label: 'Motion',
                   heading: 'Motion only where it maps to information.',
-                  body: 'The scroll-scrubbed demo on this page compresses a minute of product interaction into twenty seconds — motion as time compression. The decision cards expand under user control — motion as agency. Nothing else on either page moves. Motion borrowed from decoration is motion that has to be forgiven later.',
+                  body: 'The scroll-scrubbed demo on this page compresses a minute of product interaction into twenty seconds, motion as time compression. The decision cards expand under user control ,  motion as agency. Nothing else on either page moves. Motion borrowed from decoration is motion that has to be forgiven later.',
                 },
               ].map((item) => (
                 <div
@@ -1586,7 +1586,7 @@ export default function KeelCaseStudy() {
               ))}
             </motion.div>
 
-            {/* CTA — full design system page */}
+            {/* CTA / full design system page */}
             <motion.div variants={staggerChild} style={{ marginTop: '40px' }}>
               <Link
                 href="/work/keel/system"
@@ -1617,7 +1617,7 @@ export default function KeelCaseStudy() {
 
         <Divider />
 
-        {/* ━━━ 04 — WHAT DIDN'T SHIP ━━━ */}
+        {/* ━━━ 04 / WHAT DIDN'T SHIP ━━━ */}
         <section id="section-cut-scope" className="responsive-padding" style={{ padding: '0 48px' }}>
           <StaggerContainer>
             <div style={{ maxWidth: '720px', marginBottom: '56px' }}>
@@ -1673,7 +1673,7 @@ export default function KeelCaseStudy() {
 
         <Divider />
 
-        {/* ━━━ 05 — THE ARTIFACT ━━━ */}
+        {/* ━━━ 05 / THE ARTIFACT ━━━ */}
         <section id="section-artifact" className="responsive-padding" style={{ padding: '0 48px' }}>
           <StaggerContainer>
             <div style={{ maxWidth: '720px', marginBottom: '56px' }}>
@@ -1741,18 +1741,18 @@ export default function KeelCaseStudy() {
               accentColor={ACCENT}
               screens={[
                 {
-                  label: 'Parity — Passing',
+                  label: 'Parity: Passing',
                   description: '23 rules across 6 categories, no violations',
                   src: '/images/Keel/parity-pass-light.png',
                 },
                 {
-                  label: 'Parity — Failing',
+                  label: 'Parity: Failing',
                   description: 'Five violations on an AI-authored PR',
                   src: '/images/Keel/parity-failing-5-light.png',
                 },
                 {
                   label: 'Trust-Level Policy',
-                  description: 'Seven Suggest Only, three Draft PR, zero Auto-merge — conservative by design',
+                  description: 'Seven Suggest Only, three Draft PR, zero Auto-merge, conservative by design',
                   src: '/images/Keel/policy-light.png',
                 },
                 {
@@ -1764,7 +1764,7 @@ export default function KeelCaseStudy() {
             />
           </div>
 
-          {/* CTA — design system reference */}
+          {/* CTA / design system reference */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -1804,7 +1804,7 @@ export default function KeelCaseStudy() {
                 lineHeight: 1.3,
                 color: 'var(--text-primary)',
               }}>
-                Every surface above is built from a documented design system — tokens, components, light/dark parity. See it in full.
+                Every surface above is built from a documented design system: tokens, components, light/dark parity. See it in full.
               </p>
             </div>
             <Link
@@ -1857,14 +1857,14 @@ export default function KeelCaseStudy() {
               lineHeight: 1.6,
               color: 'var(--text-secondary)',
             }}>
-              Improver proposals in the public deployment serve from pre-recorded fixtures. The full pipeline — parity check, policy engine, supervision timeline, database writes — runs live. The AI generation step is captured rather than live-called to preserve API budget and ensure reliability for visitors.
+              Improver proposals in the public deployment serve from pre-recorded fixtures. The full pipeline (parity check, policy engine, supervision timeline, database writes) runs live. The AI generation step is captured rather than live-called to preserve API budget and ensure reliability for visitors.
             </p>
           </div>
         </section>
 
         <Divider />
 
-        {/* ━━━ 06 — POINT OF VIEW (largest visual moment) ━━━ */}
+        {/* ━━━ 06 / POINT OF VIEW (largest visual moment) ━━━ */}
         <section
           id="section-pov"
           className="responsive-padding pov-section"
@@ -1920,7 +1920,7 @@ export default function KeelCaseStudy() {
                 lineHeight: 1.7,
                 color: 'var(--text-secondary)',
               }}>
-                Spotify and GitHub solved this internally with dedicated teams. Keel doesn&rsquo;t claim to invent the category — it claims to make the solution legible for teams without Spotify&rsquo;s headcount. Contribution beats invention.
+                Spotify and GitHub solved this internally with dedicated teams. Keel doesn&rsquo;t claim to invent the category. It claims to make the solution legible for teams without Spotify&rsquo;s headcount. Contribution beats invention.
               </p>
               <p style={{
                 fontFamily: 'var(--font-body)',
@@ -2005,7 +2005,7 @@ export default function KeelCaseStudy() {
 
         <Divider />
 
-        {/* ━━━ 07 — REFLECTION ━━━ */}
+        {/* ━━━ 07 / REFLECTION ━━━ */}
         <section id="section-reflection" className="responsive-padding" style={{ padding: '0 48px' }}>
           <StaggerContainer>
             <div style={{ maxWidth: '720px', marginBottom: '48px' }}>
@@ -2050,7 +2050,7 @@ export default function KeelCaseStudy() {
                 lineHeight: 1.7,
                 color: 'var(--text-secondary)',
               }}>
-                The original plan for Improver&rsquo;s live component preview was Sandpack — CodeSandbox&rsquo;s in-browser bundler. Worked locally. In production, Sandpack&rsquo;s bundler endpoint was unreachable from my ISP — confirmed via incognito, confirmed via phone on a different network. ISP-level block, no client-side workaround. I rebuilt the preview pipeline from scratch: server-side Tailwind + PostCSS + Babel compiling TSX to static HTML + CSS, rendered in a plain iframe. 64–83ms warm compile. Zero external runtime dependencies. The lesson: external dependency risk is a design decision, not an engineering decision. Sandpack&rsquo;s one failure mode had no local workaround. The slower-to-build path eliminated an entire class of production fragility.
+                The original plan for Improver&rsquo;s live component preview was Sandpack, CodeSandbox&rsquo;s in-browser bundler. Worked locally. In production, Sandpack&rsquo;s bundler endpoint was unreachable from my ISP ,  confirmed via incognito, confirmed via phone on a different network. ISP-level block, no client-side workaround. I rebuilt the preview pipeline from scratch: server-side Tailwind + PostCSS + Babel compiling TSX to static HTML + CSS, rendered in a plain iframe. 64–83ms warm compile. Zero external runtime dependencies. The lesson: external dependency risk is a design decision, not an engineering decision. Sandpack&rsquo;s one failure mode had no local workaround. The slower-to-build path eliminated an entire class of production fragility.
               </p>
             </motion.div>
 
@@ -2073,7 +2073,7 @@ export default function KeelCaseStudy() {
                 lineHeight: 1.7,
                 color: 'var(--text-secondary)',
               }}>
-                The first version of the drift dashboard was sparse — three rows visible before scroll, one highlighted violation per card, generous whitespace. It looked correct by every design principle I hold. It felt wrong the moment I spent a day working inside it. Three rows means three violations visible at a time in a tool designed for someone reviewing fifteen AI-authored pull requests daily. The user&rsquo;s first question isn&rsquo;t &ldquo;what is this violation?&rdquo; — it&rsquo;s &ldquo;is there anything urgent in this batch?&rdquo; Sparse made that question require scrolling. The dense rebuild — ten rows visible, severity inline with the token name, compact row height — reads as information. The sparse version read as elegance. For a review tool, information is the product. Minimalism in a review surface is hostility wearing a tasteful coat.
+                The first version of the drift dashboard was sparse: three rows visible before scroll, one highlighted violation per card, generous whitespace. It looked correct by every design principle I hold. It felt wrong the moment I spent a day working inside it. Three rows means three violations visible at a time in a tool designed for someone reviewing fifteen AI-authored pull requests daily. The user&rsquo;s first question isn&rsquo;t &ldquo;what is this violation?&rdquo;. It&rsquo;s &ldquo;is there anything urgent in this batch?&rdquo; Sparse made that question require scrolling. The dense rebuild (ten rows visible, severity inline with the token name, compact row height) reads as information. The sparse version read as elegance. For a review tool, information is the product. Minimalism in a review surface is hostility wearing a tasteful coat.
               </p>
             </motion.div>
 
@@ -2096,7 +2096,7 @@ export default function KeelCaseStudy() {
                 lineHeight: 1.7,
                 color: 'var(--text-secondary)',
               }}>
-                Meridian — the synthetic design system Keel audits in the demo — has nine planted drift issues. Anchoring the demo to a system I could fully control was the right call for a solo build. But the stronger version would have run against three real public design systems from day one, with Meridian reserved for planted edge cases. Keel already ingests shadcn/ui at 100/100 as a second real-world validation. I&rsquo;d start with that pattern, not retrofit it.
+                Meridian (the synthetic design system Keel audits in the demo) has nine planted drift issues. Anchoring the demo to a system I could fully control was the right call for a solo build. But the stronger version would have run against three real public design systems from day one, with Meridian reserved for planted edge cases. Keel already ingests shadcn/ui at 100/100 as a second real-world validation. I&rsquo;d start with that pattern, not retrofit it.
               </p>
             </motion.div>
           </StaggerContainer>
@@ -2319,17 +2319,17 @@ const CUT_SCOPE_ROWS: { feature: string; reason: string }[] = [
   {
     feature: 'Fine-tuning the Improver model on the design system',
     reason:
-      'Fine-tuned taste is implicit and unauditable. You can’t inspect what the model learned. Keel uses retrieval instead — Voyage embeddings, pgvector similarity — so the design system stays the single source of truth. A token change updates immediately. Fine-tuning creates a second source that can drift from the first, which is the exact problem Keel exists to solve.',
+      'Fine-tuned taste is implicit and unauditable. You can’t inspect what the model learned. Keel uses retrieval instead (Voyage embeddings, pgvector similarity) so the design system stays the single source of truth. A token change updates immediately. Fine-tuning creates a second source that can drift from the first, which is the exact problem Keel exists to solve.',
   },
   {
     feature: 'Figma write-back',
     reason:
-      'Figma’s own MCP handles the write-back direction. Duplicating it would require translating clean JSX to Figma nodes, and that translation is lossy. Keel’s principle is clean code as output — writing lossy versions back to Figma undermines it. Deferred, not dropped.',
+      'Figma’s own MCP handles the write-back direction. Duplicating it would require translating clean JSX to Figma nodes, and that translation is lossy. Keel’s principle is clean code as output, writing lossy versions back to Figma undermines it. Deferred, not dropped.',
   },
   {
     feature: 'Pixel-diff rendering',
     reason:
-      'Would become its own product. Rendering both states, computing visual diffs, resolving layout ambiguity — that’s a visualization product inside a governance product. Link-to-version delivers 90% of the insight for 10% of the engineering.',
+      'Would become its own product. Rendering both states, computing visual diffs, resolving layout ambiguity. That’s a visualization product inside a governance product. Link-to-version delivers 90% of the insight for 10% of the engineering.',
   },
   {
     feature: 'Multi-user, teams, RBAC, SSO, billing',
@@ -2349,7 +2349,7 @@ const CUT_SCOPE_ROWS: { feature: string; reason: string }[] = [
   {
     feature: '80/20 mode (AI drafts, human polishes)',
     reason:
-      'Cut entirely, not even stubbed. Same reason as above — plus the mode itself is closest to what every other AI tool already ships. Including it would look like convergence, not a thesis.',
+      'Cut entirely, not even stubbed. Same reason as above, plus the mode itself is closest to what every other AI tool already ships. Including it would look like convergence, not a thesis.',
   },
 ]
 

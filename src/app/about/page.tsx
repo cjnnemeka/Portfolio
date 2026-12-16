@@ -54,7 +54,7 @@ export default function About() {
             gap: '64px',
             marginBottom: '48px',
           }}>
-            {/* Title block — line-by-line reveal */}
+            {/* Title block / line-by-line reveal */}
             <div style={{ flex: 1 }}>
               <div style={{ overflow: 'hidden' }}>
                 <motion.h1
@@ -392,19 +392,19 @@ export default function About() {
               {
                 year: '2024–Present',
                 role: 'Product Designer & Developer (Contract)',
-                context: 'NoelX — AI-powered patient recovery system',
+                context: 'NoelX: AI-powered patient recovery system',
                 description: 'Contracted to design and build the full product from zero. Live at noelx.co.',
               },
               {
                 year: '2023–2024',
                 role: 'Product Designer',
-                context: 'Private client — Patient booking platform',
+                context: 'Private client: Patient booking platform',
                 description: 'Redesigned patient intake and scheduling flows for a multi-location physiotherapy practice in Texas.',
               },
               {
                 year: '2022–2023',
                 role: 'Product Designer',
-                context: 'Private client — Fleet operations dashboard',
+                context: 'Private client: Fleet operations dashboard',
                 description: 'Designed real-time tracking dashboard and reporting interface for a regional fleet logistics company.',
               },
             ].map((entry, i, arr) => (

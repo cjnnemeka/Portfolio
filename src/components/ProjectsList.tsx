@@ -45,7 +45,7 @@ export default function ProjectsList() {
         </span>
       </motion.div>
 
-      {/* Project grid — 2 columns desktop, 1 column mobile */}
+      {/* Project grid / 2 columns desktop, 1 column mobile */}
       <div style={{
         display: 'grid',
         gridTemplateColumns: 'repeat(2, 1fr)',

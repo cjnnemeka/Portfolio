@@ -4,8 +4,8 @@ import SmoothScroll from "@/components/SmoothScroll";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Cj Nnemeka — Product Designer",
-  description: "Senior product designer for AI-native SaaS. I use AI tooling to take the products I design all the way to production. Available for opportunities.",
+  title: "Cj Nnemeka, Product Designer & Developer",
+  description: "I design, architect and build complete products alone. NoelX is live: a HIPAA-compliant patient recovery platform built solo in two months. Booking builds for Q1 2027.",
 };
 
 export default function RootLayout({

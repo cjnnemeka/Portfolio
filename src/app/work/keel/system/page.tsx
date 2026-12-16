@@ -1015,7 +1015,7 @@ export default function KeelDesignSystem() {
               lineHeight: 1.55,
             }}
           >
-            Keel is a tool that audits design systems. Keel&rsquo;s own surface is built from a design system — foundations, components, and theming decided before the first screen was drawn. This page is the reference. Every token and component shown below is the source of truth for what ships in the product.
+            Keel is a tool that audits design systems. Keel&rsquo;s own surface is built from a design system: foundations, components, and theming decided before the first screen was drawn. This page is the reference. Every token and component shown below is the source of truth for what ships in the product.
           </motion.p>
 
           <motion.div
@@ -1077,7 +1077,7 @@ export default function KeelDesignSystem() {
             </motion.div>
             <motion.div variants={staggerChild}>
               <SectionIntro>
-                Keel&rsquo;s foundation is narrow on purpose. Nine surface colors, three text weights, one accent, three severity tones. Narrow foundations make violations visible — which is Keel&rsquo;s job.
+                Keel&rsquo;s foundation is narrow on purpose. Nine surface colors, three text weights, one accent, three severity tones. Narrow foundations make violations visible, which is Keel&rsquo;s job.
               </SectionIntro>
             </motion.div>
 
@@ -1097,7 +1097,7 @@ export default function KeelDesignSystem() {
                   marginBottom: '32px',
                   maxWidth: '680px',
                 }}>
-                  The page is grayscale because it is a review log. Dark blue marks decision moments (accept, approve, pending, ship). Severity colors belong to drift-severity only — nothing else in the product earns red, orange, or yellow.
+                  The page is grayscale because it is a review log. Dark blue marks decision moments (accept, approve, pending, ship). Severity colors belong to drift-severity only, nothing else in the product earns red, orange, or yellow.
                 </p>
               </motion.div>
 
@@ -1206,7 +1206,7 @@ export default function KeelDesignSystem() {
                 <TypeSpecimen label="Display / 1.5rem" size="1.5rem" family="var(--font-display)" sample="Section heading" />
                 <TypeSpecimen label="Body / 1.0625rem" size="1.0625rem" family="var(--font-body)" sample="Keel watches AI-generated pull requests against your design system." />
                 <TypeSpecimen label="Body / 0.875rem" size="0.875rem" family="var(--font-body)" sample="Supporting text for labels, captions, table cells." />
-                <TypeSpecimen label="Mono / 0.8125rem" size="0.8125rem" family="var(--font-mono)" sample="Textarea.tsx — input-border — 3h ago" />
+                <TypeSpecimen label="Mono / 0.8125rem" size="0.8125rem" family="var(--font-mono)" sample="Textarea.tsx (input-border) 3h ago" />
                 <TypeSpecimen label="Mono / 0.625rem" size="0.625rem" family="var(--font-mono)" sample="EYEBROW / LABEL / METRIC LABEL" />
               </motion.div>
             </div>
@@ -1226,7 +1226,7 @@ export default function KeelDesignSystem() {
                   marginBottom: '16px',
                   maxWidth: '680px',
                 }}>
-                  Six values. Anything else is a violation — one of the three categories Keel&rsquo;s parity checker flags on AI output.
+                  Six values. Anything else is a violation, one of the three categories Keel&rsquo;s parity checker flags on AI output.
                 </p>
               </motion.div>
               <motion.div variants={staggerChild} style={{ maxWidth: '520px' }}>
@@ -1287,14 +1287,14 @@ export default function KeelDesignSystem() {
 
               <motion.div variants={staggerChild} className="keel-ds-grid-2" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '20px' }}>
                 <ComponentCard>
-                  <ComponentCaption name="Primary button" note="Black fill, subtle border, icon-first. Used for the one primary action on a view — never two at once." />
+                  <ComponentCaption name="Primary button" note="Black fill, subtle border, icon-first. Used for the one primary action on a view, never two at once." />
                   <ComponentPreview>
                     <PrimaryButton />
                   </ComponentPreview>
                 </ComponentCard>
 
                 <ComponentCard>
-                  <ComponentCaption name="Icon buttons" note="Unstyled except at hover. Used for theme toggle, settings, row actions — never for destructive work." />
+                  <ComponentCaption name="Icon buttons" note="Unstyled except at hover. Used for theme toggle, settings, row actions, never for destructive work." />
                   <ComponentPreview>
                     <IconButton ariaLabel="Toggle theme">
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
@@ -1369,14 +1369,14 @@ export default function KeelDesignSystem() {
                 </ComponentCard>
 
                 <ComponentCard>
-                  <ComponentCaption name="Avatar chip" note="Initials circle + name + email. Accent-filled circle — the only place in the product an avatar earns color." />
+                  <ComponentCaption name="Avatar chip" note="Initials circle + name + email. Accent-filled circle, the only place in the product an avatar earns color." />
                   <ComponentPreview>
                     <AvatarChip />
                   </ComponentPreview>
                 </ComponentCard>
 
                 <ComponentCard>
-                  <ComponentCaption name="Severity distribution bar" note="Proportional segments in severity colors. Dashboard-level read at a glance — how is drift distributed this week?" />
+                  <ComponentCaption name="Severity distribution bar" note="Proportional segments in severity colors. Dashboard-level read at a glance, how is drift distributed this week?" />
                   <ComponentPreview>
                     <SeverityBar />
                   </ComponentPreview>
@@ -1399,7 +1399,7 @@ export default function KeelDesignSystem() {
 
               <motion.div variants={staggerChild} className="keel-ds-grid-2" style={{ display: 'grid', gridTemplateColumns: '1.4fr 1fr', gap: '20px' }}>
                 <ComponentCard>
-                  <ComponentCaption name="Table row" note="Severity, issue text with inline code, timestamp. 48px row height is non-negotiable — fifteen rows fit above the fold." />
+                  <ComponentCaption name="Table row" note="Severity, issue text with inline code, timestamp. 48px row height is non-negotiable, fifteen rows fit above the fold." />
                   <ComponentPreview height="200px">
                     <TableRowDemo />
                   </ComponentPreview>
@@ -1432,20 +1432,20 @@ export default function KeelDesignSystem() {
                   marginBottom: '24px',
                   maxWidth: '680px',
                 }}>
-                  Keel has zero blocking modals. Anchored popovers carry settings, filters, row actions. A blocking modal in a review tool is an interruption to the reviewer&rsquo;s scan — and the scan is the job.
+                  Keel has zero blocking modals. Anchored popovers carry settings, filters, row actions. A blocking modal in a review tool is an interruption to the reviewer&rsquo;s scan, and the scan is the job.
                 </p>
               </motion.div>
 
               <motion.div variants={staggerChild} className="keel-ds-grid-2" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '20px' }}>
                 <ComponentCard>
-                  <ComponentCaption name="Settings popover — light" note="Sectioned dropdown (Account · Workspace · Session). Accent avatar, SOON chips for not-yet-shipped entries, mono shortcut affordances." />
+                  <ComponentCaption name="Settings popover: light" note="Sectioned dropdown (Account · Workspace · Session). Accent avatar, SOON chips for not-yet-shipped entries, mono shortcut affordances." />
                   <ComponentPreview height="360px" variant="dark">
                     <SettingsPopover theme="light" />
                   </ComponentPreview>
                 </ComponentCard>
 
                 <ComponentCard>
-                  <ComponentCaption name="Settings popover — dark" note="Identical IA, reinforced contrast. Section dividers slightly brightened for dark-mode legibility." />
+                  <ComponentCaption name="Settings popover: dark" note="Identical IA, reinforced contrast. Section dividers slightly brightened for dark-mode legibility." />
                   <ComponentPreview height="360px">
                     <SettingsPopover theme="dark" />
                   </ComponentPreview>
@@ -1468,7 +1468,7 @@ export default function KeelDesignSystem() {
             </motion.div>
             <motion.div variants={staggerChild}>
               <SectionIntro>
-                Every token has a light and dark value. Every component renders the same information architecture in both. The theme toggle is a lookup swap, not a re-skin — if a component looks materially different across modes, the component is wrong, not the theme.
+                Every token has a light and dark value. Every component renders the same information architecture in both. The theme toggle is a lookup swap, not a re-skin: if a component looks materially different across modes, the component is wrong, not the theme.
               </SectionIntro>
             </motion.div>
 
@@ -1479,7 +1479,7 @@ export default function KeelDesignSystem() {
               marginTop: '56px',
             }}>
               <ComponentCard>
-                <ComponentCaption name="Drift dashboard — light" note="The same rows, same hierarchy, same severities. Surfaces brighten; severity hues shift one step darker to preserve contrast." />
+                <ComponentCaption name="Drift dashboard: light" note="The same rows, same hierarchy, same severities. Surfaces brighten; severity hues shift one step darker to preserve contrast." />
                 <div style={{
                   borderRadius: '8px',
                   overflow: 'hidden',
@@ -1487,14 +1487,14 @@ export default function KeelDesignSystem() {
                 }}>
                   <ImageLightbox
                     src="/images/Keel/drift-dashboard-light.png"
-                    alt="Keel drift dashboard — light mode"
+                    alt="Keel drift dashboard: light mode"
                     style={{ width: '100%', height: 'auto', display: 'block' }}
                   />
                 </div>
               </ComponentCard>
 
               <ComponentCard>
-                <ComponentCaption name="Drift dashboard — dark" note="Dark-mode parity. Same dense layout, same ten-rows-before-scroll rule. Every component here earns its dark treatment from a token, not a stylesheet." />
+                <ComponentCaption name="Drift dashboard: dark" note="Dark-mode parity. Same dense layout, same ten-rows-before-scroll rule. Every component here earns its dark treatment from a token, not a stylesheet." />
                 <div style={{
                   borderRadius: '8px',
                   overflow: 'hidden',
@@ -1502,14 +1502,14 @@ export default function KeelDesignSystem() {
                 }}>
                   <ImageLightbox
                     src="/images/Keel/drift-dashboard-dark.png"
-                    alt="Keel drift dashboard — dark mode"
+                    alt="Keel drift dashboard: dark mode"
                     style={{ width: '100%', height: 'auto', display: 'block' }}
                   />
                 </div>
               </ComponentCard>
 
               <ComponentCard>
-                <ComponentCaption name="Parity audit — light" note="Pass-state auditing. Green fill-at-low-opacity signals a clean run. No severity hues appear when there is nothing to flag." />
+                <ComponentCaption name="Parity audit: light" note="Pass-state auditing. Green fill-at-low-opacity signals a clean run. No severity hues appear when there is nothing to flag." />
                 <div style={{
                   borderRadius: '8px',
                   overflow: 'hidden',
@@ -1517,14 +1517,14 @@ export default function KeelDesignSystem() {
                 }}>
                   <ImageLightbox
                     src="/images/Keel/parity-pass-light.png"
-                    alt="Keel parity audit — passing, light mode"
+                    alt="Keel parity audit: passing, light mode"
                     style={{ width: '100%', height: 'auto', display: 'block' }}
                   />
                 </div>
               </ComponentCard>
 
               <ComponentCard>
-                <ComponentCaption name="Parity audit — dark" note="Five violations on an AI-authored PR. Severity colors only activate when the foundation rules disagree with what was shipped." />
+                <ComponentCaption name="Parity audit: dark" note="Five violations on an AI-authored PR. Severity colors only activate when the foundation rules disagree with what was shipped." />
                 <div style={{
                   borderRadius: '8px',
                   overflow: 'hidden',
@@ -1532,7 +1532,7 @@ export default function KeelDesignSystem() {
                 }}>
                   <ImageLightbox
                     src="/images/Keel/parity-failing-5-dark.png"
-                    alt="Keel parity audit — failing, dark mode"
+                    alt="Keel parity audit: failing, dark mode"
                     style={{ width: '100%', height: 'auto', display: 'block' }}
                   />
                 </div>

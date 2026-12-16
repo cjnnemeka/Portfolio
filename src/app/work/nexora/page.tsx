@@ -343,7 +343,7 @@ function DecisionCard({
         gridTemplateColumns: '1fr 1fr',
         gap: '0px',
       }}>
-        {/* Left column — Challenge */}
+        {/* Left column / Challenge */}
         <div style={{ paddingRight: '40px' }}>
           <span style={{
             fontFamily: 'var(--font-mono)',
@@ -368,7 +368,7 @@ function DecisionCard({
           </p>
         </div>
 
-        {/* Right column — Decision + Result */}
+        {/* Right column / Decision + Result */}
         <div style={{
           borderLeft: `2px solid ${accentColor}`,
           paddingLeft: '40px',
@@ -564,7 +564,7 @@ export default function NexoraCaseStudy() {
                 lineHeight: 1.5,
               }}
             >
-              Designing a unified CRM and sales management platform that gives small service teams real-time pipeline visibility — so they stop losing deals they should be closing.
+              Designing a unified CRM and sales management platform that gives small service teams real-time pipeline visibility, so they stop losing deals they should be closing.
             </motion.p>
           </div>
 
@@ -586,7 +586,7 @@ export default function NexoraCaseStudy() {
               { label: 'Role', value: 'Product Designer' },
               { label: 'Timeline', value: '2024' },
               { label: 'Tools', value: 'Figma, FigJam, Maze, Hotjar' },
-              { label: 'Type', value: 'B2B SaaS — Concept' },
+              { label: 'Type', value: 'B2B SaaS: Concept' },
             ].map((item) => (
               <div key={item.label}>
                 <p style={{
@@ -631,15 +631,15 @@ export default function NexoraCaseStudy() {
           className="responsive-padding"
           style={{ padding: '0 48px 120px 48px' }}
         >
-          <ParallaxImage label="Nexora — Dashboard Overview" aspect="16 / 8" src="/images/Nexora/Frame 360.png" />
+          <ParallaxImage label="Nexora: Dashboard Overview" aspect="16 / 8" src="/images/Nexora/Frame 360.png" />
         </motion.section>
 
-        {/* ━━━ 01 — THE PROBLEM ━━━ */}
+        {/* ━━━ 01 / THE PROBLEM ━━━ */}
         <section className="responsive-padding" style={{ padding: '0 48px' }}>
           <StaggerContainer>
             <div style={{ maxWidth: '720px' }}>
               <motion.div variants={staggerChild}>
-                <SectionLabel text="01 — The Problem" />
+                <SectionLabel text="01 / The Problem" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <SectionTitle text="The Problem" />
@@ -647,12 +647,12 @@ export default function NexoraCaseStudy() {
               <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
                 <motion.div variants={staggerChild}>
                   <BodyText>
-                    Small service businesses running 2–8 person sales teams face a specific, measurable problem: they close fewer deals than they should — not because of bad salespeople, but because of invisible pipeline leakage. Deals stall in qualification, follow-ups slip through the cracks, and proposals go out without anyone tracking whether they converted. The team only notices when the monthly revenue number comes in short.
+                    Small service businesses running 2–8 person sales teams face a specific, measurable problem: they close fewer deals than they should, not because of bad salespeople, but because of invisible pipeline leakage. Deals stall in qualification, follow-ups slip through the cracks, and proposals go out without anyone tracking whether they converted. The team only notices when the monthly revenue number comes in short.
                   </BodyText>
                 </motion.div>
                 <motion.div variants={staggerChild}>
                   <BodyText>
-                    Existing CRM tools are built for enterprise sales orgs with dedicated ops teams. They require hours of configuration, force rigid workflows, and bury the metrics that actually matter under layers of customization. The result: small teams either abandon the CRM entirely or use it as a glorified contact list — which means pipeline data is scattered across spreadsheets, sticky notes, and memory.
+                    Existing CRM tools are built for enterprise sales orgs with dedicated ops teams. They require hours of configuration, force rigid workflows, and bury the metrics that actually matter under layers of customization. The result: small teams either abandon the CRM entirely or use it as a glorified contact list, which means pipeline data is scattered across spreadsheets, sticky notes, and memory.
                   </BodyText>
                 </motion.div>
               </div>
@@ -672,7 +672,7 @@ export default function NexoraCaseStudy() {
                 lineHeight: 1.3,
                 color: 'var(--text-primary)',
               }}>
-                "The average small sales team loses 20–35% of winnable deals to pipeline invisibility — not competitor pressure."
+                "The average small sales team loses 20–35% of winnable deals to pipeline invisibility, not competitor pressure."
               </p>
             </motion.div>
           </StaggerContainer>
@@ -680,19 +680,19 @@ export default function NexoraCaseStudy() {
 
         <Divider />
 
-        {/* ━━━ 02 — RESEARCH & DISCOVERY ━━━ */}
+        {/* ━━━ 02 / RESEARCH & DISCOVERY ━━━ */}
         <section className="responsive-padding" style={{ padding: '0 48px' }}>
           <StaggerContainer>
             <div style={{ maxWidth: '720px', marginBottom: '48px' }}>
               <motion.div variants={staggerChild}>
-                <SectionLabel text="02 — Research & Discovery" />
+                <SectionLabel text="02 / Research & Discovery" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <SectionTitle text="Research & Discovery" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <BodyText>
-                  To validate the problem space, I conducted competitive analysis across 6 existing CRM platforms (HubSpot, Pipedrive, Close, Freshsales, Salesforce Essentials, Monday Sales CRM) and synthesized findings from 15+ published user research reports on small-team sales workflows. The goal was to identify where existing tools fail small teams specifically — not where they fail in general.
+                  To validate the problem space, I conducted competitive analysis across 6 existing CRM platforms (HubSpot, Pipedrive, Close, Freshsales, Salesforce Essentials, Monday Sales CRM) and synthesized findings from 15+ published user research reports on small-team sales workflows. The goal was to identify where existing tools fail small teams specifically, not where they fail in general.
                 </BodyText>
               </motion.div>
             </div>
@@ -713,12 +713,12 @@ export default function NexoraCaseStudy() {
                 {
                   finding: '02',
                   title: 'Split Attention',
-                  body: 'Sales reps in small teams also handle invoicing, proposals, and client communication. Existing CRMs silo these functions — forcing reps to context-switch between 3–4 tools to manage a single deal from lead to payment.',
+                  body: 'Sales reps in small teams also handle invoicing, proposals, and client communication. Existing CRMs silo these functions, forcing reps to context-switch between 3–4 tools to manage a single deal from lead to payment.',
                 },
                 {
                   finding: '03',
                   title: 'Invisible Losses',
-                  body: 'Only 12% of small teams can accurately report why they lost a deal last quarter. Without structured loss-reason tracking, teams repeat the same mistakes — sending unclear proposals, following up too slowly, or losing to the same competitor.',
+                  body: 'Only 12% of small teams can accurately report why they lost a deal last quarter. Without structured loss-reason tracking, teams repeat the same mistakes, sending unclear proposals, following up too slowly, or losing to the same competitor.',
                 },
               ].map((item) => (
                 <motion.div
@@ -776,12 +776,12 @@ export default function NexoraCaseStudy() {
 
         <Divider />
 
-        {/* ━━━ 03 — KEY DESIGN DECISIONS ━━━ */}
+        {/* ━━━ 03 / KEY DESIGN DECISIONS ━━━ */}
         <section className="responsive-padding" style={{ padding: '0 48px' }}>
           <StaggerContainer>
             <div style={{ maxWidth: '720px', marginBottom: '48px' }}>
               <motion.div variants={staggerChild}>
-                <SectionLabel text="03 — Key Design Decisions" />
+                <SectionLabel text="03 / Key Design Decisions" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <SectionTitle text="Key Design Decisions" />
@@ -793,10 +793,10 @@ export default function NexoraCaseStudy() {
                 <DecisionCard
                   number="01"
                   title="Unified Pipeline + Finance"
-                  challenge="Sales teams using separate tools for leads, proposals, and invoices lose context at every handoff. A deal closes in the CRM but the invoice lives in QuickBooks — nobody tracks if it actually gets paid."
-                  decision="Designed a single platform with shared navigation between Leads, Proposals, and Invoices. Deal data flows through the entire lifecycle without re-entry. The kanban board, proposal builder, and invoice table share a common contact record — one source of truth."
+                  challenge="Sales teams using separate tools for leads, proposals, and invoices lose context at every handoff. A deal closes in the CRM but the invoice lives in QuickBooks. Nobody tracks if it actually gets paid."
+                  decision="Designed a single platform with shared navigation between Leads, Proposals, and Invoices. Deal data flows through the entire lifecycle without re-entry. The kanban board, proposal builder, and invoice table share a common contact record, one source of truth."
                   result="Eliminates the context-switch tax. A rep can move from qualifying a lead to sending a proposal to tracking the invoice without leaving the platform or re-entering data."
-                  imageLabel="Nexora — Unified Navigation Sidebar"
+                  imageLabel="Nexora: Unified Navigation Sidebar"
                   imageSrc="/images/Nexora/Frame 368.png"
                   accentColor="#E8614D"
                 />
@@ -805,10 +805,10 @@ export default function NexoraCaseStudy() {
                 <DecisionCard
                   number="02"
                   title="Guided Onboarding Over Empty States"
-                  challenge="A new user logging into an empty CRM faces a blank dashboard — no data, no guidance, no momentum. This is where 78% of small team CRM adoptions die."
+                  challenge="A new user logging into an empty CRM faces a blank dashboard: no data, no guidance, no momentum. This is where 78% of small team CRM adoptions die."
                   decision="Designed a progressive onboarding state that replaces the empty dashboard with three actionable setup cards: send a test invoice, send a test proposal, configure payment methods. Each card has a clear illustration and a single CTA. The real dashboard analytics appear below, already populated with sample data to show what the tool looks like in use."
-                  result="The user's first session has a clear path forward. They complete setup tasks and immediately see the dashboard populate — building confidence that the tool is worth investing in."
-                  imageLabel="Nexora — Onboarding Dashboard State"
+                  result="The user's first session has a clear path forward. They complete setup tasks and immediately see the dashboard populate, building confidence that the tool is worth investing in."
+                  imageLabel="Nexora: Onboarding Dashboard State"
                   imageSrc="/images/Nexora/Frame 380.png"
                   accentColor="#E8614D"
                 />
@@ -817,10 +817,10 @@ export default function NexoraCaseStudy() {
                 <DecisionCard
                   number="03"
                   title="Loss Reason Visibility"
-                  challenge="Small teams don't track why they lose deals. They know they lost — they just don't know to what. Without structured loss data, they can't improve their sales process."
-                  decision="Designed a 'Reasons for Leads Lost' card and a 'Top Objections' card directly on the Leads dashboard tab. These surface the top 3 loss reasons and objections with percentage breakdowns — no clicks, no drill-downs, no buried reports. The data is immediately visible alongside the pipeline metrics."
-                  result="Teams can identify patterns — 'our proposals are unclear' (40%) or 'we're losing to slow follow-up' (25%) — and take targeted action. This turns the dashboard from a reporting tool into a coaching tool."
-                  imageLabel="Nexora — Loss Reasons & Objections Cards"
+                  challenge="Small teams don't track why they lose deals. They know they lost. They just don't know to what. Without structured loss data, they can't improve their sales process."
+                  decision="Designed a 'Reasons for Leads Lost' card and a 'Top Objections' card directly on the Leads dashboard tab. These surface the top 3 loss reasons and objections with percentage breakdowns: no clicks, no drill-downs, no buried reports. The data is immediately visible alongside the pipeline metrics."
+                  result="Teams can identify patterns ('our proposals are unclear' (40%) or 'we're losing to slow follow-up' (25%)) and take targeted action. This turns the dashboard from a reporting tool into a coaching tool."
+                  imageLabel="Nexora: Loss Reasons & Objections Cards"
                   imageSrc="/images/Nexora/Frame 363.png"
                   accentColor="#E8614D"
                 />
@@ -829,10 +829,10 @@ export default function NexoraCaseStudy() {
                 <DecisionCard
                   number="04"
                   title="Zero-Config Start as Competitive Commitment"
-                  challenge="Every CRM competitor offers deep customization — custom pipeline stages, custom fields, custom automations. This is marketed as flexibility. In practice, it's the reason 78% of small team adoptions fail within 90 days: the product refuses to be useful until it's been extensively configured, and small teams don't have a RevOps person to do that work."
-                  decision="Designed Nexora with a working default state for every view. Pipeline stages are pre-set (Discovery → Qualified → In Conversation → Closed). Dashboard cards populate with sample data from day one. The onboarding flow has three actions total — test invoice, test proposal, configure payments — and the full product is usable after all three. Customization exists but is never required to get value in the first session."
-                  result="The design commitment shapes every IA decision: if a feature requires setup to understand, it was either removed or pre-configured. Small teams don't want to choose their pipeline stages — they want a pipeline that reflects how they already sell, which is almost always the same four stages. Nexora's competitive position is not a feature list. It's a promise: useful on day one, not after a week of setup."
-                  imageLabel="Nexora — Onboarding with Pre-Populated Sample Data"
+                  challenge="Every CRM competitor offers deep customization: custom pipeline stages, custom fields, custom automations. This is marketed as flexibility. In practice, it's the reason 78% of small team adoptions fail within 90 days: the product refuses to be useful until it's been extensively configured, and small teams don't have a RevOps person to do that work."
+                  decision="Designed Nexora with a working default state for every view. Pipeline stages are pre-set (Discovery → Qualified → In Conversation → Closed). Dashboard cards populate with sample data from day one. The onboarding flow has three actions total (test invoice, test proposal, configure payments) and the full product is usable after all three. Customization exists but is never required to get value in the first session."
+                  result="The design commitment shapes every IA decision: if a feature requires setup to understand, it was either removed or pre-configured. Small teams don't want to choose their pipeline stages. They want a pipeline that reflects how they already sell, which is almost always the same four stages. Nexora's competitive position is not a feature list. It's a promise: useful on day one, not after a week of setup."
+                  imageLabel="Nexora: Onboarding with Pre-Populated Sample Data"
                   imageSrc="/images/Nexora/Frame 380.png"
                   accentColor="#E8614D"
                 />
@@ -843,19 +843,19 @@ export default function NexoraCaseStudy() {
 
         <Divider />
 
-        {/* ━━━ 04 — THE SOLUTION ━━━ */}
+        {/* ━━━ 04 / THE SOLUTION ━━━ */}
         <section className="responsive-padding" style={{ padding: '0 48px' }}>
           <StaggerContainer>
             <div style={{ maxWidth: '720px', marginBottom: '64px' }}>
               <motion.div variants={staggerChild}>
-                <SectionLabel text="04 — The Solution" />
+                <SectionLabel text="04 / The Solution" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <SectionTitle text="The Solution" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <BodyText>
-                  Nexora is a CRM and sales management platform designed specifically for small service teams — the 2–8 person shops that need pipeline visibility without enterprise complexity. The platform unifies lead management, proposals, and invoicing under one roof, with a dashboard that surfaces the metrics that actually drive revenue: funnel conversion, deal velocity, loss patterns, and lead source ROI.
+                  Nexora is a CRM and sales management platform designed specifically for small service teams, the 2–8 person shops that need pipeline visibility without enterprise complexity. The platform unifies lead management, proposals, and invoicing under one roof, with a dashboard that surfaces the metrics that actually drive revenue: funnel conversion, deal velocity, loss patterns, and lead source ROI.
                 </BodyText>
               </motion.div>
             </div>
@@ -879,19 +879,19 @@ export default function NexoraCaseStudy() {
 
         <Divider />
 
-        {/* ━━━ 05 — INFORMATION ARCHITECTURE ━━━ */}
+        {/* ━━━ 05 / INFORMATION ARCHITECTURE ━━━ */}
         <section className="responsive-padding" style={{ padding: '0 48px' }}>
           <StaggerContainer>
             <div style={{ maxWidth: '720px', marginBottom: '48px' }}>
               <motion.div variants={staggerChild}>
-                <SectionLabel text="05 — Information Architecture" />
+                <SectionLabel text="05 / Information Architecture" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <SectionTitle text="Information Architecture" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <BodyText>
-                  The navigation structure groups functionality by user intent rather than data type. Instead of organizing by objects (contacts, deals, activities), the sidebar groups by workflow: Connections (Leads, Customers), Finance (Proposals, Invoices, Items), and Misc (Mail, Shoebox, Calendar). This mirrors how a sales rep actually thinks about their day — not &apos;I need to access a contact record&apos; but &apos;I need to follow up on a deal&apos; or &apos;I need to send an invoice.&apos;
+                  The navigation structure groups functionality by user intent rather than data type. Instead of organizing by objects (contacts, deals, activities), the sidebar groups by workflow: Connections (Leads, Customers), Finance (Proposals, Invoices, Items), and Misc (Mail, Shoebox, Calendar). This mirrors how a sales rep actually thinks about their day, not &apos;I need to access a contact record&apos; but &apos;I need to follow up on a deal&apos; or &apos;I need to send an invoice.&apos;
                 </BodyText>
               </motion.div>
             </div>
@@ -910,7 +910,7 @@ export default function NexoraCaseStudy() {
                 {
                   title: 'Finance',
                   subtitle: 'Proposals · Invoices · Items',
-                  body: 'Revenue-focused views. Proposals and invoices share a consistent table pattern with status filters, sortable columns, and inline contact popovers — reducing the learning curve between sections.',
+                  body: 'Revenue-focused views. Proposals and invoices share a consistent table pattern with status filters, sortable columns, and inline contact popovers, reducing the learning curve between sections.',
                 },
                 {
                   title: 'Misc',
@@ -971,19 +971,19 @@ export default function NexoraCaseStudy() {
 
         <Divider />
 
-        {/* ━━━ 06 — DASHBOARD DESIGN PHILOSOPHY ━━━ */}
+        {/* ━━━ 06 / DASHBOARD DESIGN PHILOSOPHY ━━━ */}
         <section className="responsive-padding" style={{ padding: '0 48px' }}>
           <StaggerContainer>
             <div style={{ maxWidth: '720px', marginBottom: '48px' }}>
               <motion.div variants={staggerChild}>
-                <SectionLabel text="06 — Dashboard Design Philosophy" />
+                <SectionLabel text="06 / Dashboard Design Philosophy" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <SectionTitle text="Dashboard Design Philosophy" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <BodyText>
-                  The dashboard uses a tab pattern — Sales and Leads — to separate two distinct user mindsets. The Sales tab answers &apos;what do I need to do today?&apos; with upcoming activities and a win/loss trend. The Leads tab answers &apos;how is our pipeline performing?&apos; with funnel metrics, source attribution, loss reasons, and objection patterns. This separation prevents cognitive overload while keeping both views one click apart.
+                  The dashboard uses a tab pattern (Sales and Leads) to separate two distinct user mindsets. The Sales tab answers &apos;what do I need to do today?&apos; with upcoming activities and a win/loss trend. The Leads tab answers &apos;how is our pipeline performing?&apos; with funnel metrics, source attribution, loss reasons, and objection patterns. This separation prevents cognitive overload while keeping both views one click apart.
                 </BodyText>
               </motion.div>
             </div>
@@ -1095,19 +1095,19 @@ export default function NexoraCaseStudy() {
 
         <Divider />
 
-        {/* ━━━ 07 — COMPONENT DESIGN SYSTEM ━━━ */}
+        {/* ━━━ 07 / COMPONENT DESIGN SYSTEM ━━━ */}
         <section className="responsive-padding" style={{ padding: '0 48px' }}>
           <StaggerContainer>
             <div style={{ maxWidth: '720px', marginBottom: '48px' }}>
               <motion.div variants={staggerChild}>
-                <SectionLabel text="07 — Component Patterns" />
+                <SectionLabel text="07 / Component Patterns" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <SectionTitle text="Component Patterns" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <BodyText>
-                  Consistency across the platform reduces cognitive load. Three core patterns repeat throughout the product: card-based dashboard widgets for scannability, data tables with status filters for dense information, and kanban columns for spatial pipeline management. Each pattern was designed once and applied across contexts — the invoices table and proposals table share identical structure, differing only in data fields.
+                  Consistency across the platform reduces cognitive load. Three core patterns repeat throughout the product: card-based dashboard widgets for scannability, data tables with status filters for dense information, and kanban columns for spatial pipeline management. Each pattern was designed once and applied across contexts, the invoices table and proposals table share identical structure, differing only in data fields.
                 </BodyText>
               </motion.div>
             </div>
@@ -1185,12 +1185,12 @@ export default function NexoraCaseStudy() {
 
         <Divider />
 
-        {/* ━━━ 08 — OUTCOME & REFLECTION ━━━ */}
+        {/* ━━━ 08 / OUTCOME & REFLECTION ━━━ */}
         <section className="responsive-padding" style={{ padding: '0 48px' }}>
           <StaggerContainer>
             <div style={{ maxWidth: '720px', marginBottom: '48px' }}>
               <motion.div variants={staggerChild}>
-                <SectionLabel text="08 — Outcome & Reflection" />
+                <SectionLabel text="08 / Outcome & Reflection" />
               </motion.div>
               <motion.div variants={staggerChild}>
                 <SectionTitle text="Outcome & Reflection" />
@@ -1198,7 +1198,7 @@ export default function NexoraCaseStudy() {
               <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
                 <motion.div variants={staggerChild}>
                   <BodyText>
-                    Nexora is a concept-stage platform design validated through competitive analysis of six CRM tools and synthesis of small-team sales research. The central design thesis — that small teams fail at CRM adoption because of configuration burden, not capability gaps — is supported by published adoption data. Every major design decision traces back to one failure mode in the competitive landscape: HubSpot and Pipedrive are powerful, but they are built for teams with the operational bandwidth to configure and maintain them. Nexora is built for teams that don't have that bandwidth and shouldn't need it.
+                    Nexora is a concept-stage platform design validated through competitive analysis of six CRM tools and synthesis of small-team sales research. The central design thesis (that small teams fail at CRM adoption because of configuration burden, not capability gaps) is supported by published adoption data. Every major design decision traces back to one failure mode in the competitive landscape: HubSpot and Pipedrive are powerful, but they are built for teams with the operational bandwidth to configure and maintain them. Nexora is built for teams that don't have that bandwidth and shouldn't need it.
                   </BodyText>
                 </motion.div>
               </div>
@@ -1268,8 +1268,8 @@ export default function NexoraCaseStudy() {
               <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
                 {[
                   'Conduct usability testing with 5–8 small sales teams to validate the onboarding flow reduces setup abandonment. The progressive disclosure hypothesis needs real-world data.',
-                  'A touch-native companion for the kanban board is a deliberate stage-2 problem. Sales reps work from their phones, but a touch-optimized pipeline card interaction is a different design problem from the desktop layout — different density, different tap targets, different navigation model. The desktop-first design is the right starting constraint for V1. Mobile is scoped to V2 specifically to avoid designing for two interaction models simultaneously before the core flows are validated.',
-                  'Add a deal velocity metric to the Leads dashboard — not just where deals are in the pipeline, but how long they\'ve been sitting at each stage. Stale deals are the silent killer of small team revenue.',
+                  'A touch-native companion for the kanban board is a deliberate stage-2 problem. Sales reps work from their phones, but a touch-optimized pipeline card interaction is a different design problem from the desktop layout: different density, different tap targets, different navigation model. The desktop-first design is the right starting constraint for V1. Mobile is scoped to V2 specifically to avoid designing for two interaction models simultaneously before the core flows are validated.',
+                  'Add a deal velocity metric to the Leads dashboard, not just where deals are in the pipeline, but how long they\'ve been sitting at each stage. Stale deals are the silent killer of small team revenue.',
                 ].map((item, i) => (
                   <div key={i} style={{ display: 'flex', gap: '12px', alignItems: 'flex-start' }}>
                     <span style={{

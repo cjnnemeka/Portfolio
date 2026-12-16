@@ -723,9 +723,9 @@ function CampaignTableRow() {
         <span style={{ textAlign: 'right' }}>Rate</span>
       </div>
       {[
-        { name: 'Recovery — Warm (90–180d)', type: 'Recovery Backlog', sent: 187, replied: 22, booked: 14, rate: '11.8%', active: true },
-        { name: 'Recovery — Cool (181–365d)', type: 'Recovery Backlog', sent: 124, replied: 9, booked: 5, rate: '7.3%', active: true },
-        { name: 'Retention — Post-Visit Nurture', type: 'Retention Nurture', sent: 43, replied: 8, booked: 3, rate: '18.6%', active: true },
+        { name: 'Recovery: Warm (90–180d)', type: 'Recovery Backlog', sent: 187, replied: 22, booked: 14, rate: '11.8%', active: true },
+        { name: 'Recovery: Cool (181–365d)', type: 'Recovery Backlog', sent: 124, replied: 9, booked: 5, rate: '7.3%', active: true },
+        { name: 'Retention: Post-Visit Nurture', type: 'Retention Nurture', sent: 43, replied: 8, booked: 3, rate: '18.6%', active: true },
       ].map((row, i, arr) => (
         <div key={row.name} style={{
           display: 'grid',
@@ -1111,7 +1111,7 @@ export default function NoelXDesignSystem() {
               lineHeight: 1.55,
             }}
           >
-            NoelX sells serious infrastructure at a premium price. The dashboard is the client&rsquo;s window into their system — it has to look like Stripe Dashboard meets Linear, tuned for a wellness audience. Warm neutrals, an amber brand, Inter everywhere. This page is the source of truth for every surface that ships.
+            NoelX sells serious infrastructure at a premium price. The dashboard is the client&rsquo;s window into their system. It has to look like Stripe Dashboard meets Linear, tuned for a wellness audience. Warm neutrals, an amber brand, Inter everywhere. This page is the source of truth for every surface that ships.
           </motion.p>
 
           <motion.div
@@ -1171,7 +1171,7 @@ export default function NoelXDesignSystem() {
             </motion.div>
             <motion.div variants={staggerChild}>
               <SectionIntro>
-                The palette is deliberately narrow. A warm off-white canvas signals wellness (not fintech). Amber is the single brand color — it only shows on active, selected, and decision states. Six semantic colors map to six classification outcomes — nothing else in the product earns them.
+                The palette is deliberately narrow. A warm off-white canvas signals wellness (not fintech). Amber is the single brand color: it only shows on active, selected, and decision states. Six semantic colors map to six classification outcomes ,  nothing else in the product earns them.
               </SectionIntro>
             </motion.div>
 
@@ -1191,7 +1191,7 @@ export default function NoelXDesignSystem() {
                   marginBottom: '32px',
                   maxWidth: '680px',
                 }}>
-                  Four surfaces — a light canvas for data, a dark sidebar for navigation. Three text weights. Five amber stops. Six semantic colors mapped to the six classification outcomes of every patient message (Booked, Interested, Question, Needs Review, Opt Out, Not Interested).
+                  Four surfaces, a light canvas for data, a dark sidebar for navigation. Three text weights. Five amber stops. Six semantic colors mapped to the six classification outcomes of every patient message (Booked, Interested, Question, Needs Review, Opt Out, Not Interested).
                 </p>
               </motion.div>
 
@@ -1290,7 +1290,7 @@ export default function NoelXDesignSystem() {
                   marginBottom: '16px',
                   maxWidth: '680px',
                 }}>
-                  One family across every surface. Numbers switch to tabular figures so dollars and counts line up cleanly in stat cards and tables. The decision to drop mono — normally default in dashboards — keeps the interface feeling like serious consumer-facing software rather than developer tooling.
+                  One family across every surface. Numbers switch to tabular figures so dollars and counts line up cleanly in stat cards and tables. The decision to drop mono (normally default in dashboards) keeps the interface feeling like serious consumer-facing software rather than developer tooling.
                 </p>
               </motion.div>
 
@@ -1299,7 +1299,7 @@ export default function NoelXDesignSystem() {
                 <TypeSpecimen label="display-md" size="28px" weight={600} sample="34 patients reactivated" />
                 <TypeSpecimen label="heading-lg" size="20px" weight={600} sample="Dashboard" />
                 <TypeSpecimen label="heading-md" size="16px" weight={600} sample="Recent activity" />
-                <TypeSpecimen label="body" size="14px" weight={400} sample="Maria G. — Botox — Would love to come back in!" />
+                <TypeSpecimen label="body" size="14px" weight={400} sample="Maria G. (Botox) Would love to come back in!" />
                 <TypeSpecimen label="micro" size="11px" weight={600} sample="THIS WEEK · BOOKED · NEEDS REVIEW" />
               </motion.div>
             </div>
@@ -1369,7 +1369,7 @@ export default function NoelXDesignSystem() {
                   marginBottom: '32px',
                   maxWidth: '680px',
                 }}>
-                  Shadows alone never carry a card — the border provides structure, the shadow provides the subtle lift. Three levels map to three elevation tiers: default cards, dropdowns, modals.
+                  Shadows alone never carry a card, the border provides structure, the shadow provides the subtle lift. Three levels map to three elevation tiers: default cards, dropdowns, modals.
                 </p>
               </motion.div>
               <motion.div variants={staggerChild} className="noelx-ds-shadows" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '24px' }}>
@@ -1418,7 +1418,7 @@ export default function NoelXDesignSystem() {
                 </ComponentCard>
 
                 <ComponentCard>
-                  <ComponentCaption name="Time-range toggle" note="Four fixed options: 6M / 3M / 30D / 7D. Always in descending range order. Active state uses amber-50 bg with amber-200 border — the soft, warm amber-tint pattern used throughout." />
+                  <ComponentCaption name="Time-range toggle" note="Four fixed options: 6M / 3M / 30D / 7D. Always in descending range order. Active state uses amber-50 bg with amber-200 border, the soft, warm amber-tint pattern used throughout." />
                   <ComponentPreview>
                     <TimeRangeToggle active="6M" />
                   </ComponentPreview>
@@ -1442,8 +1442,8 @@ export default function NoelXDesignSystem() {
               <motion.div variants={staggerChild}>
                 <ComponentCard>
                   <ComponentCaption
-                    name="Classification badge — six variants"
-                    note="Every inbound patient message resolves into one of six classifications. Each owns its own hue + icon + label. The pair is immutable across the product — nothing else in the system earns these colors."
+                    name="Classification badge: six variants"
+                    note="Every inbound patient message resolves into one of six classifications. Each owns its own hue + icon + label. The pair is immutable across the product, nothing else in the system earns these colors."
                   />
                   <ComponentPreview>
                     <ClassificationBadge type="BOOKED" />
@@ -1458,7 +1458,7 @@ export default function NoelXDesignSystem() {
 
               <motion.div variants={staggerChild} className="noelx-ds-grid-2" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '20px', marginTop: '20px' }}>
                 <ComponentCard>
-                  <ComponentCaption name="Stat card" note="Icon chip in amber-50 + label top-left, sparkline top-right. Display-md value + change indicator below. The dashboard's workhorse — four above the revenue chart." />
+                  <ComponentCaption name="Stat card" note="Icon chip in amber-50 + label top-left, sparkline top-right. Display-md value + change indicator below. The dashboard's workhorse, four above the revenue chart." />
                   <ComponentPreview height="160px">
                     <StatCard />
                   </ComponentPreview>
@@ -1489,12 +1489,12 @@ export default function NoelXDesignSystem() {
             {/* TABLES & FEEDS */}
             <div style={{ marginTop: '56px' }}>
               <motion.div variants={staggerChild}>
-                <SubsectionHeading label="Tables & feeds" name="How data scans — row by row" />
+                <SubsectionHeading label="Tables & feeds" name="How data scans: row by row" />
               </motion.div>
 
               <motion.div variants={staggerChild}>
                 <ComponentCard>
-                  <ComponentCaption name="Activity feed item" note="Initials-chip avatar colored by classification outcome. Name + badge + timestamp in one row. Treatment eyebrow + truncated reply preview below. Hover-only bg — never a selected state." />
+                  <ComponentCaption name="Activity feed item" note="Initials-chip avatar colored by classification outcome. Name + badge + timestamp in one row. Treatment eyebrow + truncated reply preview below. Hover-only bg, never a selected state." />
                   <ComponentPreview height="140px">
                     <ActivityFeedItem />
                   </ComponentPreview>
@@ -1503,7 +1503,7 @@ export default function NoelXDesignSystem() {
 
               <motion.div variants={staggerChild} style={{ marginTop: '20px' }}>
                 <ComponentCard>
-                  <ComponentCaption name="Campaign table row" note="Subtle-bg header. Campaign name + type + active pill on the left, four numeric columns right-aligned with tabular nums. Booked count in green; rate in amber — the two numbers that matter." />
+                  <ComponentCaption name="Campaign table row" note="Subtle-bg header. Campaign name + type + active pill on the left, four numeric columns right-aligned with tabular nums. Booked count in green; rate in amber, the two numbers that matter." />
                   <ComponentPreview height="260px">
                     <CampaignTableRow />
                   </ComponentPreview>
@@ -1519,14 +1519,14 @@ export default function NoelXDesignSystem() {
 
               <motion.div variants={staggerChild} className="noelx-ds-grid-2" style={{ display: 'grid', gridTemplateColumns: '1fr 1.6fr', gap: '20px' }}>
                 <ComponentCard>
-                  <ComponentCaption name="Sidebar — dark" note="220px fixed width. Active state: amber-50 bg, amber-500 text + icon + 3px left border. Inactive: gray-400 text on transparent. The only dark surface in the product — a deliberate anchor." />
+                  <ComponentCaption name="Sidebar: dark" note="220px fixed width. Active state: amber-50 bg, amber-500 text + icon + 3px left border. Inactive: gray-400 text on transparent. The only dark surface in the product, a deliberate anchor." />
                   <ComponentPreview variant="sidebar" height="280px">
                     <SidebarNav />
                   </ComponentPreview>
                 </ComponentCard>
 
                 <ComponentCard>
-                  <ComponentCaption name="Top bar" note="Page title + context subtitle on the left. Search, notification bell (amber dot for unread), avatar on the right. 64px height, 1px bottom border — no shadow." />
+                  <ComponentCaption name="Top bar" note="Page title + context subtitle on the left. Search, notification bell (amber dot for unread), avatar on the right. 64px height, 1px bottom border, no shadow." />
                   <ComponentPreview height="180px">
                     <TopBar />
                   </ComponentPreview>
@@ -1550,7 +1550,7 @@ export default function NoelXDesignSystem() {
                   marginBottom: '24px',
                   maxWidth: '680px',
                 }}>
-                  Attention states live inline. A dashboard that interrupts its owner with modals loses trust quickly — every alert instead lands as a soft-amber banner at the top of the content area, with a single action to resolve it.
+                  Attention states live inline. A dashboard that interrupts its owner with modals loses trust quickly, every alert instead lands as a soft-amber banner at the top of the content area, with a single action to resolve it.
                 </p>
               </motion.div>
 
@@ -1577,7 +1577,7 @@ export default function NoelXDesignSystem() {
             </motion.div>
             <motion.div variants={staggerChild}>
               <SectionIntro>
-                Light is the canvas — where data lives, where the eye rests, where the user spends hours each day. Dark is the anchor — the sidebar, always in the same place, always signalling &ldquo;you are inside NoelX&rdquo;. The same tokens drive both: amber still means brand, text-tertiary still means quiet, 6px radii still means chip. One system, two surfaces.
+                Light is the canvas: where data lives, where the eye rests, where the user spends hours each day. Dark is the anchor ,  the sidebar, always in the same place, always signalling &ldquo;you are inside NoelX&rdquo;. The same tokens drive both: amber still means brand, text-tertiary still means quiet, 6px radii still means chip. One system, two surfaces.
               </SectionIntro>
             </motion.div>
 
@@ -1588,14 +1588,14 @@ export default function NoelXDesignSystem() {
               marginTop: '56px',
             }}>
               <ComponentCard>
-                <ComponentCaption name="Dark sidebar in context" note="Always fixed, always 220px. Amber-on-dark is the highest-contrast pairing in the system — reserved for the active route." />
+                <ComponentCaption name="Dark sidebar in context" note="Always fixed, always 220px. Amber-on-dark is the highest-contrast pairing in the system, reserved for the active route." />
                 <ComponentPreview variant="sidebar" height="300px">
                   <SidebarNav />
                 </ComponentPreview>
               </ComponentCard>
 
               <ComponentCard>
-                <ComponentCaption name="Light dashboard in context" note="Warm off-white canvas, white cards, soft shadows, amber for decision moments only. The same token palette as the sidebar — lookup-swapped, not re-skinned." />
+                <ComponentCaption name="Light dashboard in context" note="Warm off-white canvas, white cards, soft shadows, amber for decision moments only. The same token palette as the sidebar, lookup-swapped, not re-skinned." />
                 <ComponentPreview height="300px">
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '14px', width: '100%', maxWidth: '560px' }}>
                     <AlertBanner />
