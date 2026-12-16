@@ -87,7 +87,7 @@ export default function About() {
                     color: 'var(--text-primary)',
                   }}
                 >
-                  Product Designer.
+                  Designer &amp; Developer.
                 </motion.h1>
               </div>
 
@@ -105,7 +105,7 @@ export default function About() {
                   lineHeight: 1.5,
                 }}
               >
-                I design and build production software. Not prototypes — real systems with real users, real business logic, and real revenue impact.
+                I design and build production software. Not prototypes. Real systems with real users, real business logic and real revenue attached.
               </motion.p>
             </div>
 
@@ -154,8 +154,8 @@ export default function About() {
             }}
           >
             {[
-              { label: 'Location', value: 'United States', accent: false },
-              { label: 'Availability', value: 'Immediately', accent: false },
+              { label: 'Location', value: 'Houston, Texas', accent: false },
+              { label: 'Availability', value: 'Booking Q1 2027', accent: false },
             ].map((item) => (
               <div key={item.label}>
                 <p style={{
@@ -206,7 +206,7 @@ export default function About() {
                 lineHeight: 1.7,
                 color: 'var(--text-primary)',
               }}>
-                I&rsquo;m a product designer who also builds. I use AI tools like Claude Code to go from design to working software, which means I can prototype, test, and ship without waiting on a dev team. NoelX is the best example. I designed the product, built the frontend and backend, integrated the AI pipeline, and deployed it. It&rsquo;s live at noelx.co.
+                I studied biology, then spent ten years in product design, and I write the production code myself. That combination is the point. On most software projects the person who understands the domain and the person who writes the code are two different people talking through a document, and the gap between them is where the product gets worse. There is no gap here. You explain the problem once, to the person who is going to build it.
               </p>
               <p style={{
                 fontFamily: 'var(--font-body)',
@@ -216,7 +216,7 @@ export default function About() {
                 color: 'var(--text-secondary)',
                 marginTop: '24px',
               }}>
-                NoelX is the case for &ldquo;can this person ship a full product end-to-end for a real market?&rdquo; Keel is the case for &ldquo;can this person read where the discipline is going and stake out a thesis before the category consolidates?&rdquo; Two different questions. Both need answers.
+                NoelX is the proof. I designed it, architected it, wrote the frontend and the backend, built the AI pipeline, handled the compliance posture and deployed it. Two months, one person, live at noelx.co. A team of four would have spent six, because most of a team&rsquo;s cost is coordination rather than work.
               </p>
             </motion.div>
 

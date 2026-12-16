@@ -30,8 +30,8 @@ const fadeIn = {
 
 export default function Hero() {
   const headlineLines = [
-    'I turn ambiguity',
-    'into usable products.',
+    'I build complete',
+    'products alone.',
   ]
 
   return (
@@ -59,7 +59,7 @@ export default function Hero() {
           marginBottom: '48px',
         }}
       >
-        Cj Nnemeka — Product Designer
+        Cj Nnemeka · Product Designer &amp; Developer
       </motion.p>
 
       {/* Headline */}
@@ -117,7 +117,7 @@ export default function Hero() {
           marginBottom: '40px',
         }}
       >
-        Senior product designer for AI-native SaaS — I use AI tooling to take designs all the way to production.
+        I design, architect and build complex software end to end. No team to staff and no handoff, which is why it ships in weeks instead of quarters.
       </motion.p>
 
       {/* Status pills */}
@@ -128,7 +128,7 @@ export default function Hero() {
         variants={fadeIn}
         style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', justifyContent: 'center' }}
       >
-        {['Available', 'United States', 'AI-Native SaaS'].map((label) => (
+        {['Booking Q1 2027', 'Houston, TX', 'Design to Production'].map((label) => (
           <span key={label} style={{
             fontFamily: 'var(--font-mono)',
             fontSize: '0.5625rem',
