@@ -11,6 +11,16 @@ export const projects = [
     thumbnail: '/images/noelx/MacBook_Mockup_thumb.png',
   },
   {
+    slug: 'visitwise',
+    title: 'VisitWise',
+    subtitle: 'Prior Authorization for Independent Clinics',
+    description: 'A production healthcare SaaS tracking insurance authorizations for small clinics. 67,499 lines, 161 test files, 57 migrations, OCR, PDF generation and a HIPAA security posture designed before the first screen. Built solo with a revenue cycle specialist.',
+    role: 'Design, architecture, full stack',
+    year: '2026',
+    tags: ['Full Stack', 'Healthcare', 'HIPAA', 'In Build'],
+    color: '#0E7C66',
+  },
+  {
     slug: 'keel',
     title: 'Keel',
     subtitle: 'Governance for AI-Authored Design Systems',

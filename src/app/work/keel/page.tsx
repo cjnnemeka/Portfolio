@@ -1113,9 +1113,9 @@ export default function KeelCaseStudy() {
             }}
           >
             {[
-              { label: 'Role', value: 'Product Designer & Builder' },
-              { label: 'Timeline', value: '2026' },
-              { label: 'Tools', value: 'Next.js, TypeScript, Tailwind, Postgres, Anthropic API' },
+              { label: 'Role', value: 'Design, architecture, full stack' },
+              { label: 'Scale', value: '23,570 lines, monorepo, 21 test files' },
+              { label: 'Stack', value: 'Next.js, TypeScript, Postgres, Anthropic API, Docker' },
               { label: 'Type', value: 'AI-Native: Live Demo' },
             ].map((item) => (
               <div key={item.label}>
