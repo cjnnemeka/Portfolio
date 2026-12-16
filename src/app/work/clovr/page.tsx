@@ -238,7 +238,7 @@ function TechMarquee() {
 function AnimatedMetric({ value }: { value: string }) {
   const ref = useRef(null)
   const isInView = useInView(ref, { once: true, margin: '-100px' })
-  const [display, setDisplay] = useState('0')
+  const [display, setDisplay] = useState(value)
 
   useEffect(() => {
     if (!isInView) return
@@ -1145,8 +1145,7 @@ export default function ClovrCaseStudy() {
               </h3>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
                 {[
-                  'Conduct usability testing with 3–5 CPG finance teams to validate whether the three-panel deduction layout actually reduces validation time. The 45-to-10 minute estimate is based on workflow analysis, not measured task completion.',
-                  'Design an automated deduction matching flow using AI suggestions, the current dispute modal requires manual reason selection, but pattern detection could pre-fill the most likely dispute reason based on historical data for that retailer and promotion type.',
+                  'Design an automated deduction matching flow using AI suggestions. The current dispute modal requires manual reason selection, but pattern detection could pre-fill the most likely dispute reason based on historical data for that retailer and promotion type.',
                   'Build a deduction aging dashboard showing how long each open claim has been sitting relative to the dispute window deadline. Time-pressure visualization would help teams prioritize claims about to expire over recently received ones.',
                   'Run structured usability sessions with 3–5 CPG finance teams to validate the three-panel deduction layout under real workflow conditions. The 45-to-under-10-minute estimate is grounded in workflow analysis, but measured task completion data would either confirm the design or reveal where the layout breaks down at speed.',
                 ].map((item, i) => (

@@ -174,7 +174,7 @@ function ParallaxImage({ label, aspect = '16 / 10', src }: { label: string; aspe
 function AnimatedMetric({ value }: { value: string }) {
   const ref = useRef(null)
   const isInView = useInView(ref, { once: true, margin: '-100px' })
-  const [display, setDisplay] = useState('0')
+  const [display, setDisplay] = useState(value)
 
   useEffect(() => {
     if (!isInView) return
@@ -1533,7 +1533,7 @@ export default function KeelCaseStudy() {
                 {
                   label: 'Density',
                   heading: 'Review is dense. Decision is sparse.',
-                  body: 'The dashboard and parity audit show as much as fits, the user is scanning for outliers. The Improver proposal and policy config are spacious ,  the user is making a call. Density maps to cognitive load, not to aesthetic preference. A sparse review surface would be an anti-feature.',
+                  body: 'The dashboard and parity audit show as much as fits. The user is scanning for outliers. The Improver proposal and policy config are spacious ,  the user is making a call. Density maps to cognitive load, not to aesthetic preference. A sparse review surface would be an anti-feature.',
                 },
                 {
                   label: 'Motion',

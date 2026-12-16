@@ -238,7 +238,7 @@ function TechMarquee() {
 function AnimatedMetric({ value }: { value: string }) {
   const ref = useRef(null)
   const isInView = useInView(ref, { once: true, margin: '-100px' })
-  const [display, setDisplay] = useState('0')
+  const [display, setDisplay] = useState(value)
 
   useEffect(() => {
     if (!isInView) return
