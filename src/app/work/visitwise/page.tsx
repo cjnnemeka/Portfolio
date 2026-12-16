@@ -5,6 +5,7 @@ import { motion, useScroll, useTransform, useInView } from 'framer-motion'
 import Link from 'next/link'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
+import VisitWiseArchitecture from '@/components/VisitWiseArchitecture'
 
 const ACCENT = '#0E7C66'
 
@@ -383,6 +384,10 @@ export default function VisitWise() {
               <BodyText>
                 Built in ten phases, in order, with 72 of 103 planned tasks complete. The hard parts are not the screens. Payer letters arrive as scanned PDFs, so the system reads them with OCR. Authorization forms have to come back out as filled, valid PDFs, so it generates them field by field. Overnight preparation of upcoming re-authorizations runs on a Postgres-backed job queue, chosen specifically so that no additional vendor ever touches patient data.
               </BodyText>
+            </motion.div>
+
+            <motion.div variants={fadeUp} style={{ margin: '8px 0 44px' }}>
+              <VisitWiseArchitecture />
             </motion.div>
 
             <motion.div variants={fadeUp}>
